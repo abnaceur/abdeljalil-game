@@ -31,6 +31,7 @@ def sources():
             for k, (base, resolution) in SETS.items()}
     maps.update({k:[f'{base}_{suffix}_1k.jpg' for suffix in ('diff', 'alpha')]
                  for k, base in FOLIAGE.items()})
+    maps["Lettering"] = ["T_AMI_Lettering.png"]
     return maps
 
 

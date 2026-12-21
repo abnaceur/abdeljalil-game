@@ -800,6 +800,664 @@
           1.9143999814987183
         ]
       ]
+    },
+    "SM_AMI_Bollard": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 1208,
+      "bounds": [
+        [
+          -0.15421999990940094,
+          -0.15421999990940094,
+          -0.009999999776482582
+        ],
+        [
+          0.15421999990940094,
+          0.15421999990940094,
+          0.9200000166893005
+        ]
+      ]
+    },
+    "SM_AMI_Bollard_Far": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 176,
+      "bounds": [
+        [
+          -0.15299999713897705,
+          -0.15299999713897705,
+          0.0
+        ],
+        [
+          0.15299999713897705,
+          0.15299999713897705,
+          0.9179999828338623
+        ]
+      ]
+    },
+    "SM_AMI_Quay": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 1400,
+      "bounds": [
+        [
+          -0.2549999952316284,
+          -0.25113001465797424,
+          -0.009999999776482582
+        ],
+        [
+          0.2549999952316284,
+          0.25113001465797424,
+          5.692999839782715
+        ]
+      ]
+    },
+    "SM_AMI_Quay_Far": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 208,
+      "bounds": [
+        [
+          -0.2549999952316284,
+          -0.2549999952316284,
+          0.0
+        ],
+        [
+          0.2549999952316284,
+          0.2549999952316284,
+          5.658999919891357
+        ]
+      ]
+    },
+    "SM_AMI_Avenue": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 1224,
+      "bounds": [
+        [
+          -0.23486000299453735,
+          -2.9149999618530273,
+          -0.009999999776482582
+        ],
+        [
+          0.23486000299453735,
+          0.23486000299453735,
+          9.79800033569336
+        ]
+      ]
+    },
+    "SM_AMI_Avenue_Far": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 130,
+      "bounds": [
+        [
+          -0.2329999953508377,
+          -2.9149999618530273,
+          0.0
+        ],
+        [
+          0.2329999953508377,
+          0.2329999953508377,
+          9.782999992370605
+        ]
+      ]
+    },
+    "SM_AMI_Seat": {
+      "slots": [
+        "Solid",
+        "Walnut"
+      ],
+      "triangles": 1712,
+      "bounds": [
+        [
+          -1.2070000171661377,
+          -0.3089999854564667,
+          0.0
+        ],
+        [
+          1.2070000171661377,
+          0.3795900046825409,
+          0.8904399871826172
+        ]
+      ]
+    },
+    "SM_AMI_Seat_Far": {
+      "slots": [
+        "Solid",
+        "Walnut"
+      ],
+      "triangles": 132,
+      "bounds": [
+        [
+          -1.2074999809265137,
+          -0.3125,
+          0.0010000000474974513
+        ],
+        [
+          1.2074999809265137,
+          0.3795900046825409,
+          0.8904399871826172
+        ]
+      ]
+    },
+    "SM_AMI_Litter": {
+      "slots": [
+        "Solid",
+        "Walnut"
+      ],
+      "triangles": 2668,
+      "bounds": [
+        [
+          -0.3400000035762787,
+          -0.3400000035762787,
+          0.0
+        ],
+        [
+          0.3400000035762787,
+          0.3400000035762787,
+          1.0180000066757202
+        ]
+      ]
+    },
+    "SM_AMI_Litter_Far": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 304,
+      "bounds": [
+        [
+          -0.335999995470047,
+          -0.3195500075817108,
+          0.0
+        ],
+        [
+          0.335999995470047,
+          0.3195500075817108,
+          1.0119999647140503
+        ]
+      ]
+    },
+    "SM_AMI_Terrace0": {
+      "slots": [
+        "Solid",
+        "Jersey",
+        "Stone",
+        "Sprig"
+      ],
+      "triangles": 8998,
+      "bounds": [
+        [
+          -2.2695701122283936,
+          -2.2695701122283936,
+          -0.0020000000949949026
+        ],
+        [
+          2.2695701122283936,
+          2.2695701122283936,
+          3.3980000019073486
+        ]
+      ]
+    },
+    "SM_AMI_Terrace0_Far": {
+      "slots": [
+        "Solid",
+        "Jersey",
+        "Sprig"
+      ],
+      "triangles": 688,
+      "bounds": [
+        [
+          -2.240000009536743,
+          -2.240000009536743,
+          -0.0017999999690800905
+        ],
+        [
+          2.240000009536743,
+          2.240000009536743,
+          3.3980000019073486
+        ]
+      ]
+    },
+    "SM_AMI_Terrace1": {
+      "slots": [
+        "Solid",
+        "Jersey",
+        "Stone",
+        "Sprig"
+      ],
+      "triangles": 9426,
+      "bounds": [
+        [
+          -2.2695701122283936,
+          -2.2695701122283936,
+          -0.0020000000949949026
+        ],
+        [
+          2.2695701122283936,
+          2.2695701122283936,
+          3.3980000019073486
+        ]
+      ]
+    },
+    "SM_AMI_Terrace1_Far": {
+      "slots": [
+        "Solid",
+        "Jersey",
+        "Sprig"
+      ],
+      "triangles": 688,
+      "bounds": [
+        [
+          -2.240000009536743,
+          -2.240000009536743,
+          -0.0017999999690800905
+        ],
+        [
+          2.240000009536743,
+          2.240000009536743,
+          3.3980000019073486
+        ]
+      ]
+    },
+    "SM_AMI_Terrace2": {
+      "slots": [
+        "Solid",
+        "Jersey",
+        "Stone",
+        "Sprig"
+      ],
+      "triangles": 8998,
+      "bounds": [
+        [
+          -2.2695701122283936,
+          -2.2695701122283936,
+          -0.0020000000949949026
+        ],
+        [
+          2.2695701122283936,
+          2.2695701122283936,
+          3.3980000019073486
+        ]
+      ]
+    },
+    "SM_AMI_Terrace2_Far": {
+      "slots": [
+        "Solid",
+        "Jersey",
+        "Sprig"
+      ],
+      "triangles": 688,
+      "bounds": [
+        [
+          -2.240000009536743,
+          -2.240000009536743,
+          -0.0017999999690800905
+        ],
+        [
+          2.240000009536743,
+          2.240000009536743,
+          3.3980000019073486
+        ]
+      ]
+    },
+    "SM_AMI_Courts": {
+      "slots": [
+        "M_AM_Finishes",
+        "M_AM_Basalt",
+        "M_AM_Signs"
+      ],
+      "triangles": 14184,
+      "bounds": [
+        [
+          -129.7736053466797,
+          -193.58999633789062,
+          0.0
+        ],
+        [
+          111.83499908447266,
+          7.269999980926514,
+          24.22386932373047
+        ]
+      ]
+    },
+    "SM_AMI_Goal": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 14874,
+      "bounds": [
+        [
+          -0.10499999672174454,
+          -3.765000104904175,
+          -0.03999999910593033
+        ],
+        [
+          2.072999954223633,
+          3.765000104904175,
+          2.50600004196167
+        ]
+      ]
+    },
+    "SM_AMI_Goal_Far": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 5048,
+      "bounds": [
+        [
+          -0.06599999964237213,
+          -3.7214200496673584,
+          -0.03999999910593033
+        ],
+        [
+          2.072999954223633,
+          3.7214200496673584,
+          2.504349946975708
+        ]
+      ]
+    },
+    "SM_AMI_Floodlight": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 1194,
+      "bounds": [
+        [
+          -1.6519999504089355,
+          -0.3425000011920929,
+          -0.16699999570846558
+        ],
+        [
+          1.6519999504089355,
+          0.4644399881362915,
+          14.583800315856934
+        ]
+      ]
+    },
+    "SM_AMI_Floodlight_Far": {
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 346,
+      "bounds": [
+        [
+          -1.6519999504089355,
+          -0.24372999370098114,
+          -0.16699999570846558
+        ],
+        [
+          1.6519999504089355,
+          0.4644399881362915,
+          14.583800315856934
+        ]
+      ]
+    },
+    "SM_AMI_Backstop": {
+      "slots": [
+        "Solid",
+        "StadiumFence",
+        "Lettering"
+      ],
+      "triangles": 2042,
+      "bounds": [
+        [
+          -0.13099999725818634,
+          -36.08100128173828,
+          -0.14499999582767487
+        ],
+        [
+          0.08100000023841858,
+          36.08100128173828,
+          4.77400016784668
+        ]
+      ]
+    },
+    "SM_AMI_Football": {
+      "slots": [
+        "Solid",
+        "Pitch"
+      ],
+      "triangles": 14,
+      "bounds": [
+        [
+          -56.0,
+          -37.0,
+          -0.15449999272823334
+        ],
+        [
+          56.0,
+          37.0,
+          0.0
+        ]
+      ]
+    },
+    "SM_AMI_Flag": {
+      "slots": [
+        "Solid",
+        "Pennant"
+      ],
+      "triangles": 182,
+      "bounds": [
+        [
+          -0.04399999976158142,
+          -0.041850000619888306,
+          -0.009999999776482582
+        ],
+        [
+          0.5730000138282776,
+          0.053939998149871826,
+          1.6180000305175781
+        ]
+      ]
+    },
+    "SM_AMI_Grass": {
+      "slots": [
+        "Grass"
+      ],
+      "triangles": 15376,
+      "bounds": [
+        [
+          -2.0054399967193604,
+          -2.0093801021575928,
+          -0.0020000000949949026
+        ],
+        [
+          2.003880023956299,
+          2.0060501098632812,
+          0.03400000184774399
+        ]
+      ]
+    },
+    "SM_AMI_Coffee0": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 7862,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.8185999989509583,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee0_Far": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 798,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.7099999785423279,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee1": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 7830,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.8185999989509583,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee1_Far": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 798,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.7099999785423279,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee2": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 8590,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.8185999989509583,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee2_Far": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 798,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.7099999785423279,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee3": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 7862,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.8185999989509583,
+          4.635000228881836
+        ]
+      ]
+    },
+    "SM_AMI_Coffee3_Far": {
+      "slots": [
+        "Plaster",
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Glazing",
+        "Lettering"
+      ],
+      "triangles": 798,
+      "bounds": [
+        [
+          -2.2179999351501465,
+          0.008999999612569809,
+          0.3865000009536743
+        ],
+        [
+          2.2179999351501465,
+          0.7099999785423279,
+          4.635000228881836
+        ]
+      ]
     }
   },
   "materials": [
@@ -807,12 +1465,25 @@
     "Cluster",
     "Curtain",
     "Fronds",
+    "Glazing",
+    "Grass",
+    "Jersey",
     "Jet",
+    "Lettering",
+    "M_AM_Basalt",
+    "M_AM_Finishes",
+    "M_AM_Signs",
     "Palm",
+    "Pennant",
     "Petals",
+    "Pitch",
+    "Plaster",
     "Solid",
     "Spray",
-    "Sprig"
+    "Sprig",
+    "StadiumFence",
+    "Stone",
+    "Walnut"
   ],
   "models": {
     "DatePalm0": {
@@ -968,6 +1639,139 @@
       "switch": 38,
       "distance": 115,
       "shadow": false
+    },
+    "Bollard": {
+      "near": "SM_AMI_Bollard",
+      "far": "SM_AMI_Bollard_Far",
+      "switch": 24,
+      "distance": 121,
+      "shadow": true
+    },
+    "Quay": {
+      "near": "SM_AMI_Quay",
+      "far": "SM_AMI_Quay_Far",
+      "switch": 46,
+      "distance": 368,
+      "shadow": true
+    },
+    "Avenue": {
+      "near": "SM_AMI_Avenue",
+      "far": "SM_AMI_Avenue_Far",
+      "switch": 53,
+      "distance": 437,
+      "shadow": true
+    },
+    "Seat": {
+      "near": "SM_AMI_Seat",
+      "far": "SM_AMI_Seat_Far",
+      "switch": 33,
+      "distance": 158,
+      "shadow": true
+    },
+    "Litter": {
+      "near": "SM_AMI_Litter",
+      "far": "SM_AMI_Litter_Far",
+      "switch": 21,
+      "distance": 99,
+      "shadow": true
+    },
+    "Terrace0": {
+      "near": "SM_AMI_Terrace0",
+      "far": "SM_AMI_Terrace0_Far",
+      "switch": 25,
+      "distance": 213,
+      "shadow": true
+    },
+    "Terrace1": {
+      "near": "SM_AMI_Terrace1",
+      "far": "SM_AMI_Terrace1_Far",
+      "switch": 25,
+      "distance": 213,
+      "shadow": true
+    },
+    "Terrace2": {
+      "near": "SM_AMI_Terrace2",
+      "far": "SM_AMI_Terrace2_Far",
+      "switch": 25,
+      "distance": 213,
+      "shadow": true
+    },
+    "Courts": {
+      "near": "SM_AMI_Courts",
+      "far": "",
+      "switch": 0.0,
+      "distance": 1480,
+      "shadow": true
+    },
+    "Goal": {
+      "near": "SM_AMI_Goal",
+      "far": "SM_AMI_Goal_Far",
+      "switch": 44,
+      "distance": 206,
+      "shadow": true
+    },
+    "Floodlight": {
+      "near": "SM_AMI_Floodlight",
+      "far": "SM_AMI_Floodlight_Far",
+      "switch": 74,
+      "distance": 573,
+      "shadow": true
+    },
+    "Backstop": {
+      "near": "SM_AMI_Backstop",
+      "far": "",
+      "switch": 0.0,
+      "distance": 312,
+      "shadow": false
+    },
+    "Football": {
+      "near": "SM_AMI_Football",
+      "far": "",
+      "switch": 0.0,
+      "distance": 1675,
+      "shadow": false
+    },
+    "Flag": {
+      "near": "SM_AMI_Flag",
+      "far": "",
+      "switch": 0.0,
+      "distance": 179,
+      "shadow": false
+    },
+    "Grass": {
+      "near": "SM_AMI_Grass",
+      "far": "",
+      "switch": 0.0,
+      "distance": 8.5,
+      "shadow": false
+    },
+    "Coffee0": {
+      "near": "SM_AMI_Coffee0",
+      "far": "SM_AMI_Coffee0_Far",
+      "switch": 29,
+      "distance": 118,
+      "shadow": false
+    },
+    "Coffee1": {
+      "near": "SM_AMI_Coffee1",
+      "far": "SM_AMI_Coffee1_Far",
+      "switch": 29,
+      "distance": 118,
+      "shadow": false
+    },
+    "Coffee2": {
+      "near": "SM_AMI_Coffee2",
+      "far": "SM_AMI_Coffee2_Far",
+      "switch": 29,
+      "distance": 118,
+      "shadow": false
+    },
+    "Coffee3": {
+      "near": "SM_AMI_Coffee3",
+      "far": "SM_AMI_Coffee3_Far",
+      "switch": 29,
+      "distance": 118,
+      "shadow": false
     }
   },
   "swaps": [
@@ -976,7 +1780,16 @@
     "Ghaf",
     "Olive",
     "Agave",
-    "Oleander"
+    "Oleander",
+    "Marker",
+    "QuayLamp",
+    "RoadLantern",
+    "Bench",
+    "Bin",
+    "Cafe1",
+    "Cafe2",
+    "Cafe3",
+    "ActivePitches"
   ],
   "instances": {
     "DatePalm0": 87,
@@ -1000,6 +1813,25 @@
     "Cascade": 1,
     "Spring": 24,
     "Fountain": 16,
-    "Arc": 16
+    "Arc": 16,
+    "Bollard": 87,
+    "Quay": 158,
+    "Avenue": 359,
+    "Seat": 159,
+    "Litter": 16,
+    "Terrace0": 36,
+    "Terrace1": 21,
+    "Terrace2": 31,
+    "Courts": 1,
+    "Football": 3,
+    "Goal": 6,
+    "Backstop": 6,
+    "Flag": 12,
+    "Floodlight": 24,
+    "Grass": 1596,
+    "Coffee0": 22,
+    "Coffee1": 23,
+    "Coffee2": 23,
+    "Coffee3": 22
   }
 }

@@ -11,7 +11,7 @@ import sys
 from shapely import Polygon, contains_xy
 import numpy as np
 
-from assets import city, trs, interactive_car, surface_points
+from assets import city, trs, interactive_car, surface_points, DATA
 from maryah import COAST, HOME, RAW, ROOT, DESKTOP, WORK, File, json, bc
 
 BRUSH = {'Twigs', 'Lagoon', 'Waterwall', 'Pool', 'ClearPane', 'DisplayGlass',
@@ -33,7 +33,7 @@ def collect():
         name = key.removeprefix('SM_AM_')
         if name.startswith(('Outer', 'Reem', 'Gulf')):
             continue
-        if not contains_xy(coast, *pivot[:2]):
+        if name not in ('WatersideDining','WaterGarden') and not contains_xy(coast, *pivot[:2]):
             lo, hi = np.asarray(chart['assets'][key]['bounds_m'])
             if not contains_xy(coast, *((lo+hi)*[.5, -.5, .5]@basis+pivot)[:2]):
                 continue
@@ -46,6 +46,16 @@ def collect():
                 'Marker': ((0, 0, .79), .39, 2.84)
             }[name]
             lamps.append((*((np.array(local)@basis)+pivot), power, radius*p['scale'][0]))
+        if name in ('Cafe1','Cafe2','Cafe3'):
+            # Small festoon lamp immediately under the parasol. Offset it
+            # from the shaft so visibility rays reach the seating area.
+            for side in (-1,1):
+                point = np.array([.266*side,0,2.62])@basis+pivot
+                lamps.append((*point,.59,5.32))
+        if name=='GardenSeat':
+            for side in (-1,1):
+                point = np.array([0,1.018*side,.52])@basis+pivot
+                lamps.append((*point,.41,2.81))
         objects[key].append(p)
     for light in chart['interior_lights']:
         pos = np.array(light['position'])*.01
@@ -62,6 +72,31 @@ def collect():
     for y in (-9, 9):
         for x in np.arange(164., 279., 12.):
             lamps.append((x, y, 15., .65, 14.))
+    # Spots under the canopy and the shore-side approach to the cascade.
+    for x in (-58., -48., -39., -31.):
+        for y in (-27., -11., 0., 11., 27.):
+            lamps.append((x, y, 9.2 if x< -44 else 11.6, .7, 15.))
+    for y in (-8.,8.):
+        for x in (-20.,-11.):
+            lamps.append((x,y,12.96,.96,14.))
+    for s in (-1,1):
+        for x in np.arange(22.,132.,13.):
+            for y in (42.,56.):
+                lamps.append((x,y*s,14.95,.64,12.3))
+        for x in (142,152):
+            lamps.append((x,s*5.,14.42,.77,11.6))
+    for x,y in ((-73,-354),(45,-354),(51,-479)):
+        for s in (-1,1):
+            for t in (-1,1):
+                for dx in (19,54):
+                    lamps.append((x+dx*s,y+36.62*t,16.01,1.53,59.))
+    # The same positions also drive normal-dependent glints on polished
+    # trim, wet surfaces and passing cars. Mark cooler sports floodlights.
+    out=File(WORK/'MaryahLamps.td')
+    out.put('4sI',b'TML2',len(lamps))
+    out.array(lamps)
+    out.close()
+    (WORK/'MaryahLamps.td').replace(DATA/'MaryahLamps.td')
 
     with (WORK/'maryah-scene.bin').open('wb') as out:
         out.write(struct.pack('<II', len(lamps), 0))
@@ -79,7 +114,9 @@ def collect():
         for mesh in glb.g['meshes']:
             for p in objects[mesh['name']]:
                 for material, tri in surface_points(glb, mesh, p):
-                    if material in BRUSH:
+                    if material in BRUSH or (material=='Hedge' and key in {
+                            'SM_AM_FormalGardens','SM_AM_GalleriaAtrium','SM_AM_GalleriaBoulevard',
+                            'SM_AM_UpperRoads','SM_AM_RosewoodPodium'}):
                         continue
                     mat = chart['materials']['M_AM_'+material]
                     value = np.dot([.2126, .7152, .0722], mat['linear'])

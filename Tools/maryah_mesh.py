@@ -190,3 +190,27 @@ class Library:
         (HOME/'Island.json').write_text(json.dumps(spec, indent=2)+'\n')
         print(f'Al Maryah Island   {len(self.meshes)} meshes, {active:,} placements, {self.count:,} unique triangles')
         print('Replaced', {key:len(self.original[key]) for key in self.swaps})
+
+
+def retained(site,name,keep):
+    """Bring over unmodified sections when re-authoring one part of a large,
+    single-instance building. Preserve UVs, normals and original materials."""
+    from assets import city
+    gl=city()
+    data=next(row for row in gl.g['meshes'] if row['name']=='SM_AM_'+name)
+    (position,yaw,scale),=site.original[name]
+    assert abs(yaw)<.0001 and np.allclose(scale,1)
+    b=Piece()
+    for part in data['primitives']:
+        mat=gl.g['materials'][part['material']]['name']
+        attrs=part['attributes']
+        pos=gl.read(attrs['POSITION'])[:,[0,2,1]]
+        normals=gl.read(attrs['NORMAL'])[:,[0,2,1]]
+        uv=gl.read(attrs['TEXCOORD_0']) if 'TEXCOORD_0' in attrs else np.zeros((len(pos),2))
+        tris=gl.read(part['indices']).reshape(-1,3)
+        use=keep(mat,pos[tris]+position,uv[tris])
+        if not np.any(use):continue
+        indices,lookup=np.unique(tris[use].ravel(),return_inverse=True)
+        b.geom(pos[indices],normals[indices],uv[indices],[finish('ffffff')]*len(indices),
+               lookup.reshape(-1,3),mat)
+    return b
