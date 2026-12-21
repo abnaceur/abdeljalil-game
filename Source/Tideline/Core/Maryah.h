@@ -31,3 +31,16 @@ inline float weight(V p){
     return smooth((inland(p)+extent)/(extent*.68f));
 }
 }
+
+namespace td::maryah {
+// A high camera just across the channel can frame the whole island. Evaluate
+// the point in view as well, fading the extension out near pedestrian height.
+inline float viewWeight(const Camera& view){
+    const float here=weight(view.eye);
+    if(here>=1.f||view.eye.z<18.f)return here;
+    const float reach=std::min(1250.f,(view.eye.z-12.f)*7.7f);
+    V front=dir(view.yaw,view.pitch).xy();
+    const float vista=std::max(weight(view.eye+front*(reach*.52f)),weight(view.eye+front*reach));
+    return std::max(here,vista*smooth((view.eye.z-18.f)/35.f));
+}
+}
