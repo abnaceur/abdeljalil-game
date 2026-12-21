@@ -1,5 +1,6 @@
 #include "DriveGame.h"
 #include "Boulevard.h"
+#include "Maryah.h"
 
 namespace td {
 void ActorState::animate(Motion state,float clock,float dt) {
@@ -194,16 +195,18 @@ void DriveGame::updateCamera(float dt,const Input& in,bool snap) {
     carBounce*=std::exp(-10*dt);
     float bob=drivingCar?-.055f*motor.braking+focusCar.heave*.64f:std::sin(4*pi*stepPhase)*.021f*sat(speed/2);
     const bool pair=showNora()&&!in.focus&&!fight.active();
-    // Ease into the pedestrian framing on the upper block. Hand the full
-    // frame back to the car over the existing door and seating animation.
-    const float street=photo||assignment()||in.focus||pair||fight.active()?0.f:boulevard::weight(pos);
-    const float height=mix(pair?1.18f:1.42f-.16f*street,1.34f+.13f*(focusCar.spec().height-1.4f),transition);
+    // Ease over the shoulder on the island. Retain the wider composition at
+    // the waterfall and preserve the car, focus, family and sparring cameras.
+    const bool framed=!photo&&!assignment()&&!in.focus&&!pair&&!fight.active();
+    const float street=framed?boulevard::weight(pos):0.f;
+    const float quay=framed?maryah::weight(pos)*(1.f-street):0.f;
+    const float height=mix(pair?1.18f:1.42f-.16f*street-.21f*quay,1.34f+.13f*(focusCar.spec().height-1.4f),transition);
     pos.z=eyeHeight+height+bob-carBounce;
     const float view=wrap(viewYaw+(in.lookBack?pi:0.f));
     const V axis=dir(view,viewPitch),side=dir(view).right();
-    const float offset=(fight.active()?.59f:in.focus?.45f:.24f+.38f*street)*(1-transition);
+    const float offset=(fight.active()?.59f:in.focus?.45f:.24f+.38f*street+.51f*quay)*(1-transition);
     const float pull=sat(speed/48.f);
-    const float natural=mix(fight.active()?3.16f:in.focus?2.55f:pair?4.55f:3.78f+.2f*street,6.65f+pull*1.1f+focusCar.deploy*1.49f,transition);
+    const float natural=mix(fight.active()?3.16f:in.focus?2.55f:pair?4.55f:3.78f+.2f*street-.49f*quay,6.65f+pull*1.1f+focusCar.deploy*1.49f,transition);
     const float distanceMode=cameraMode==0?0:(cameraMode==1?1.75f:-1.02f);
     const float targetDistance=clamp(natural+distanceMode+zoom,.55f,28);
     V focus=pos+side*(offset+transition*clamp(motor.turnRate*.42f,-.46f,.46f));

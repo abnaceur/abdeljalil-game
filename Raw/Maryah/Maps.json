@@ -1,0 +1,90 @@
+{
+  "Granite": [
+    "granite_tile_04_diff_2k.jpg",
+    "granite_tile_04_nor_dx_2k.jpg",
+    "granite_tile_04_arm_2k.jpg"
+  ],
+  "Pavers": [
+    "large_floor_tiles_02_diff_2k.jpg",
+    "large_floor_tiles_02_nor_dx_2k.jpg",
+    "large_floor_tiles_02_arm_2k.jpg"
+  ],
+  "Turf": [
+    "grass_ground_diff_2k.jpg",
+    "grass_ground_nor_dx_2k.jpg",
+    "grass_ground_arm_2k.jpg"
+  ],
+  "Sandstone": [
+    "sandstone_blocks_08_diff_1k.jpg",
+    "sandstone_blocks_08_nor_dx_1k.jpg",
+    "sandstone_blocks_08_arm_1k.jpg"
+  ],
+  "Terrazzo": [
+    "terrazzo_tiles_diff_1k.jpg",
+    "terrazzo_tiles_nor_dx_1k.jpg",
+    "terrazzo_tiles_arm_1k.jpg"
+  ],
+  "Concrete": [
+    "concrete_slab_wall_diff_1k.jpg",
+    "concrete_slab_wall_nor_dx_1k.jpg",
+    "concrete_slab_wall_arm_1k.jpg"
+  ],
+  "Bark": [
+    "bark_bluegum_diff_1k.jpg",
+    "bark_bluegum_nor_dx_1k.jpg",
+    "bark_bluegum_arm_1k.jpg"
+  ],
+  "Palm": [
+    "palm_bark_diff_1k.jpg",
+    "palm_bark_nor_dx_1k.jpg",
+    "palm_bark_arm_1k.jpg"
+  ],
+  "Jersey": [
+    "cotton_jersey_diff_1k.jpg",
+    "cotton_jersey_nor_dx_1k.jpg",
+    "cotton_jersey_arm_1k.jpg"
+  ],
+  "Plaster": [
+    "white_stucco_diff_1k.jpg",
+    "white_stucco_nor_dx_1k.jpg",
+    "white_stucco_arm_1k.jpg"
+  ],
+  "Brick": [
+    "pavement_04_diff_1k.jpg",
+    "pavement_04_nor_dx_1k.jpg",
+    "pavement_04_arm_1k.jpg"
+  ],
+  "Rubber": [
+    "rubber_tiles_diff_1k.jpg",
+    "rubber_tiles_nor_dx_1k.jpg",
+    "rubber_tiles_arm_1k.jpg"
+  ],
+  "Sprig": [
+    "tree_small_02_leaves_diff_1k.jpg",
+    "tree_small_02_leaves_alpha_1k.jpg"
+  ],
+  "Cluster": [
+    "jacaranda_tree_leaves_diff_1k.jpg",
+    "jacaranda_tree_leaves_alpha_1k.jpg"
+  ],
+  "Bermuda": [
+    "grass_bermuda_01_diff_1k.jpg",
+    "grass_bermuda_01_alpha_1k.jpg"
+  ],
+  "Petals": [
+    "flower_gazania_diff_1k.jpg",
+    "flower_gazania_alpha_1k.jpg"
+  ],
+  "Clover": [
+    "shrub_sorrel_01_diff_1k.jpg",
+    "shrub_sorrel_01_alpha_1k.jpg"
+  ],
+  "Foliage": [
+    "shrub_04_diff_1k.jpg",
+    "shrub_04_alpha_1k.jpg"
+  ],
+  "Leaves": [
+    "island_tree_01_leaves_diff_1k.jpg",
+    "island_tree_01_leaves_alpha_1k.jpg"
+  ]
+}

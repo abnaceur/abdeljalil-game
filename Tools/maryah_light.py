@@ -12,7 +12,7 @@ from shapely import Polygon, contains_xy
 import numpy as np
 
 from assets import city, trs, interactive_car, surface_points
-from maryah import COAST, HOME, RAW, ROOT, DESKTOP, WORK, File, Image, json, pack_image
+from maryah import COAST, HOME, RAW, ROOT, DESKTOP, WORK, File, json, bc
 
 BRUSH = {'Twigs', 'Lagoon', 'Waterwall', 'Pool', 'ClearPane', 'DisplayGlass',
          'SmokedPane', 'BlackNet'}
@@ -104,9 +104,7 @@ def package():
     out = File(WORK/'MaryahLight.td')
     out.write(b'TML1')
     for name in ('Access', 'Transfer'):
-        with Image.open(HOME/f'T_AMI_{name}.png') as image:
-            assert image.size == (4096, 4096)
-            pack_image(out, image, 0)
+        bc(out, HOME/f'T_AMI_{name}.png')
     out.close()
     (WORK/'MaryahLight.td').replace(DESKTOP/'MaryahLight.td')
 

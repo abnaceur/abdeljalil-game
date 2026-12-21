@@ -1,5 +1,6 @@
 #include "Ink.h"
 #include "Boulevard.h"
+#include "Maryah.h"
 
 namespace td {
 using namespace style;
@@ -346,7 +347,7 @@ void Hud::radar(){
     text("N",n.x,n.y-6,12,paper,strong,.5f);
     const auto name=game->mapName(game->currentPlace());
     if(!game->drivingNow()&&!game->showNora()&&!game->fight.active()&&game->toastTime>0&&
-       game->toast==landmarks[5]&&boulevard::weight(game->hero.p)>.5f)return;
+       maryah::weight(game->hero.p)>.5f&&maryah::arrival(game->toast)>=0)return;
     text(name,origin.x,h-45,15,paper,strong,.5f,0,true);
 }
 } // namespace td

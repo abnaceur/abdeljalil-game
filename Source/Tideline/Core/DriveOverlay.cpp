@@ -1,6 +1,7 @@
 #include "Ink.h"
 #include "RoadFX.h"
 #include "Boulevard.h"
+#include "Maryah.h"
 
 namespace td {
 using namespace style;
@@ -235,7 +236,7 @@ void Hud::overlay(){
             text("GATE   "+two(r.next),rx-108,143,17,mint,display,.5f,1);alpha=1;
         }
     } else {
-        const bool street=!drive&&!fight.active()&&!game->showNora()&&boulevard::weight(game->hero.p)>.5f;
+        const bool street=!drive&&!fight.active()&&!game->showNora()&&maryah::weight(game->hero.p)>.5f;
         if(game->showNora()&&(drive||game->interaction())){
             const float top=game->toastTime>0||game->mapPin>=0?112.f:51.f;
             const string status=game->leaving?"Getting out":game->nora.seated?"Passenger":"Getting in";
@@ -247,12 +248,13 @@ void Hud::overlay(){
         if(game->toastTime>0){
             alpha=sat(game->toastTime*3.5f);
             const auto value=caps(game->toast);
-            if(street&&game->toast==landmarks[5]){
-                // Give the physical bridge sign room above the road.
+            const int destination=maryah::arrival(game->toast);
+            if(street&&destination>=0){
+                // Keep the view ahead clear as each place name comes up.
                 const float left=x-12,top=h-355;
                 box(left,top+7,35,2,gold);
-                text("ABU DHABI",left+48,top,13,gold,strong,0,3.6f,true);
-                text("AL MARYAH BOULEVARD",left,top+22,22,paper,display,0,.9f,true);
+                text(destination==5?"ABU DHABI":"AL MARYAH ISLAND",left+48,top,13,gold,strong,0,3.6f,true);
+                text(destination==5?"AL MARYAH BOULEVARD":value,left,top+22,22,paper,display,0,.9f,true);
             }else{
                 float tw=width(value,20,display,.25f);
                 slant(x,51,tw+56,54,0xdd071824,11);

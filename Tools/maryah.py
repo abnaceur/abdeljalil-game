@@ -3,8 +3,8 @@ import argparse
 import json
 import subprocess
 from pathlib import Path
-from PIL import Image
-from assets import RAW, ROOT, DESKTOP, WORK, File, pack_image
+from maryah_bc import bc
+from assets import RAW, ROOT, DESKTOP, WORK, File
 
 HOME = RAW / 'Maryah'
 SKIES = [
@@ -34,9 +34,7 @@ def skies(directory):
         if directory:
             subprocess.run([WORK/'maryah-sky', directory/f'{name}_4k.hdr', dest,
                             str(mode), '4096', str(gain)], check=True)
-        with Image.open(dest) as texture:
-            assert texture.size == (4096, 1024)
-            pack_image(out, texture, 0)
+        bc(out, dest)
     out.close()
     (WORK/'MaryahSky.td').replace(DESKTOP/'MaryahSky.td')
 

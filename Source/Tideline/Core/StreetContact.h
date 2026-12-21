@@ -2,6 +2,7 @@
 #include "Presentation.h"
 #include "RoadFX.h"
 #include "Boulevard.h"
+#include "Maryah.h"
 
 // Small, soft occlusion patches keep nearby tyres and shoes grounded even
 // in the full shade of the towers, or when cascaded shadows are disabled.
@@ -87,11 +88,11 @@ public:
         shoes(figure,1.f);
         if(game.showNora())shoes(NoraDraw(game),.58f);
         const V view=dir(game.camera.yaw,game.camera.pitch);
-        if(game.profile.cfg.traffic&&boulevard::weight(game.camera.eye)>0){
+        if(game.profile.cfg.traffic&&maryah::weight(game.camera.eye)>0){
             for(const auto& person:game.people){
                 const V delta=person.p-game.camera.eye;
                 if(delta.len2()>sq(26)||delta.dot(view)<-1||delta.len2()<.8f)continue;
-                const float weight=boulevard::weight(person.p)*smooth((sq(26)-delta.len2())/sq(18));
+                const float weight=maryah::weight(person.p)*smooth((sq(26)-delta.len2())/sq(18));
                 const float floor=game.world.floor(person.p+up(.24f));
                 if(weight<=0||std::abs(person.p.z-floor)>.35f)continue;
                 const V axis=dir(person.yaw)*person.size;

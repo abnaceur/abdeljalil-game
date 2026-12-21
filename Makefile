@@ -169,3 +169,13 @@ $(OBJ)/Tools/MaryahLight.o: CPPFLAGS += -fopenmp -isystem "$(EMBREE_DIR)/include
 .work/maryah-light: $(COMMON) $(OBJ)/Linux/Renderer.o $(OBJ)/Tools/MaryahLight.o
 	$(CXX) $^ -o $@ $(LIBS) -fopenmp -L"$(UE_ENGINE)/Binaries/Linux" -Wl,-rpath,"$(UE_ENGINE)/Binaries/Linux" -lembree4
 -include $(OBJ)/Tools/MaryahLight.d
+
+ISPC_PATH ?= $(UE_ENGINE)/Binaries/ThirdParty/Intel/ISPCTexComp/Linux64-Release
+ISPC_LIBCXX ?= $(UE_ENGINE)/Source/ThirdParty/Unix/LibCxx/lib/Unix/x86_64-unknown-linux-gnu
+$(OBJ)/Tools/MaryahBC.o: CPPFLAGS += -fopenmp -isystem "$(STB_DIR)" -isystem "$(UE_ENGINE)/Source/ThirdParty/Intel/ISPCTexComp/ISPCTextureCompressor-14d998c/ispc_texcomp"
+.work/maryah-bc: $(OBJ)/Tools/MaryahBC.o
+	$(CXX) $^ -o $@ -l:libz.so.1 -fopenmp -L"$(ISPC_PATH)" -Wl,-rpath,"$(ISPC_PATH)" -lispc_texcomp "$(ISPC_LIBCXX)/libc++.a" "$(ISPC_LIBCXX)/libc++abi.a"
+-include $(OBJ)/Tools/MaryahBC.d
+.work/maryah-probe: $(COMMON) $(OBJ)/Linux/Renderer.o $(OBJ)/Tools/MaryahProbe.o
+	$(CXX) $^ -o $@ $(LIBS)
+-include $(OBJ)/Tools/MaryahProbe.d

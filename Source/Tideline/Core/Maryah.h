@@ -1,7 +1,11 @@
 #pragma once
-#include "DriveTypes.h"
+#include "Islands.h"
 
 namespace td::maryah {
+inline int arrival(const std::string& name){
+    for(int i=0;i<6;++i)if(name==landmarks[i])return i;
+    return -1;
+}
 inline constexpr V shore[]={
 #include "MaryahShore.inl"
 };
