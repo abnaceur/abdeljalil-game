@@ -1,5 +1,21 @@
 # Tideline 1.5 · Abu Dhabi Islands
 
+Race at Yas Marina, then leave the track to explore the islands of Abu Dhabi.
+
+<p align="center">
+  <img src="Docs/portfolio/tideline.webp" width="552" alt="A violet sports car, two cones and a chequered flag on a pocket-sized race circuit.">
+</p>
+
+A race at Yas Marina and a walk through the city share one world. Try a tournament for lap-by-lap competition, or follow Nora between island landmarks at your own pace.
+
+The trailer follows the violet car across the waterfront, then steps inside the labs and auditorium at 42 Abu Dhabi.
+
+`Unreal Engine` · `C++` · `3D environments` · `Game systems`
+
+[Trailer · 2:06](https://github.com/abnaceur/personal-website/blob/main/public/film/tideline.mp4) (private portfolio access) · [How to play](#play)
+
+## Project notes
+
 Race at Yas Marina Circuit, then explore the islands with Nora. Both editions read earlier saves. A new tournament adds championship progress, so keep a separate save if you plan to play an older version too.
 
 **[Al Maryah Boulevard](Docs/Boulevard.md)** has a rebuilt 200 m stretch beside the Galleria in both editions. Choose **Free roam** on a new profile or **Pin Point → City → Al Maryah Blvd** on a returning one.
