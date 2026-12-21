@@ -1,0 +1,382 @@
+{
+  "name": "Abdeljalil Realistic",
+  "height_cm": 181.645,
+  "fps": 30,
+  "in_place": true,
+  "reference_pose": "A",
+  "fbx_up": "+Z",
+  "fbx_character_front": "+X",
+  "root": "root",
+  "lods": [
+    {
+      "file": "Mesh/SK_AbdeljalilReal.fbx",
+      "vertices": 168520,
+      "triangles": 234178,
+      "influences": 4
+    },
+    {
+      "file": "Mesh/SK_AbdeljalilReal_LOD1.fbx",
+      "vertices": 49662,
+      "triangles": 73930,
+      "influences": 4
+    },
+    {
+      "file": "Mesh/SK_AbdeljalilReal_LOD2.fbx",
+      "vertices": 11847,
+      "triangles": 22065,
+      "influences": 4
+    }
+  ],
+  "clips": {
+    "Idle": {
+      "frames": 121,
+      "duration_s": 4.0,
+      "loop": true,
+      "speed_cm_s": 0,
+      "file": "Animation/A_AJR_Idle.fbx",
+      "foot_contacts_zero_based": {}
+    },
+    "Walk_F": {
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 128,
+      "file": "Animation/A_AJR_Walk_F.fbx",
+      "foot_contacts_zero_based": {
+        "LeftFoot": 0,
+        "RightFoot": 15
+      }
+    },
+    "Run_F": {
+      "frames": 21,
+      "duration_s": 0.666667,
+      "loop": true,
+      "speed_cm_s": 291,
+      "file": "Animation/A_AJR_Run_F.fbx",
+      "foot_contacts_zero_based": {
+        "LeftFoot": 0,
+        "RightFoot": 10
+      }
+    },
+    "Walk_B": {
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 91,
+      "file": "Animation/A_AJR_Walk_B.fbx",
+      "foot_contacts_zero_based": {
+        "LeftFoot": 29,
+        "RightFoot": 14
+      }
+    },
+    "Strafe_L": {
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 60,
+      "file": "Animation/A_AJR_Strafe_L.fbx",
+      "foot_contacts_zero_based": {
+        "LeftFoot": 0,
+        "RightFoot": 15
+      }
+    },
+    "Strafe_R": {
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 60,
+      "file": "Animation/A_AJR_Strafe_R.fbx",
+      "foot_contacts_zero_based": {
+        "LeftFoot": 15,
+        "RightFoot": 0
+      }
+    },
+    "Jump_Start": {
+      "frames": 14,
+      "duration_s": 0.433333,
+      "loop": false,
+      "speed_cm_s": 0,
+      "file": "Animation/A_AJR_Jump_Start.fbx",
+      "foot_contacts_zero_based": {}
+    },
+    "Jump_Loop": {
+      "frames": 25,
+      "duration_s": 0.8,
+      "loop": true,
+      "speed_cm_s": 0,
+      "file": "Animation/A_AJR_Jump_Loop.fbx",
+      "foot_contacts_zero_based": {}
+    },
+    "Jump_Land": {
+      "frames": 17,
+      "duration_s": 0.533333,
+      "loop": false,
+      "speed_cm_s": 0,
+      "file": "Animation/A_AJR_Jump_Land.fbx",
+      "foot_contacts_zero_based": {}
+    },
+    "Wave": {
+      "frames": 85,
+      "duration_s": 2.8,
+      "loop": false,
+      "speed_cm_s": 0,
+      "file": "Animation/A_AJR_Wave.fbx",
+      "foot_contacts_zero_based": {}
+    },
+    "Drive": {
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": false,
+      "speed_cm_s": 0,
+      "file": "Animation/A_AJR_Drive.fbx",
+      "foot_contacts_zero_based": {},
+      "steering_seconds": {
+        "minimum": 0.0,
+        "straight": 0.5,
+        "maximum": 1.0
+      },
+      "seated_hip_height_cm": 65.0
+    }
+  },
+  "textures": {
+    "Face_BaseColor": "Textures/T_AJR_Face_BaseColor.png",
+    "Face_Normal_DX": "Textures/T_AJR_Face_Normal_DX.png",
+    "Face_ORM": "Textures/T_AJR_Face_ORM.png",
+    "Skin_BaseColor": "Textures/T_AJR_Skin_BaseColor.png",
+    "Skin_Normal_DX": "Textures/T_AJR_Skin_Normal_DX.png",
+    "Skin_ORM": "Textures/T_AJR_Skin_ORM.png",
+    "Eyes_BaseColor": "Textures/T_AJR_Eyes_BaseColor.png",
+    "Cloth_BaseColor": "Textures/T_AJR_Cloth_BaseColor.png",
+    "Cloth_Normal_DX": "Textures/T_AJR_Cloth_Normal_DX.png",
+    "Cloth_ORM": "Textures/T_AJR_Cloth_ORM.png",
+    "Tailoring_BaseColor": "Textures/T_AJR_Tailoring_BaseColor.png",
+    "Tailoring_Normal_DX": "Textures/T_AJR_Tailoring_Normal_DX.png",
+    "Tailoring_ORM": "Textures/T_AJR_Tailoring_ORM.png",
+    "Brogues_BaseColor": "Textures/T_AJR_Brogues_BaseColor.png",
+    "Brogues_Normal_DX": "Textures/T_AJR_Brogues_Normal_DX.png",
+    "Brogues_ORM": "Textures/T_AJR_Brogues_ORM.png",
+    "Groom_BaseColor": "Textures/T_AJR_Groom_BaseColor.png",
+    "Groom_Normal_DX": "Textures/T_AJR_Groom_Normal_DX.png",
+    "Groom_ORM": "Textures/T_AJR_Groom_ORM.png",
+    "Findings_BaseColor": "Textures/T_AJR_Findings_BaseColor.png",
+    "Findings_Normal_DX": "Textures/T_AJR_Findings_Normal_DX.png",
+    "Findings_ORM": "Textures/T_AJR_Findings_ORM.png"
+  },
+  "materials": [
+    "M_AJR_Face",
+    "M_AJR_Skin",
+    "M_AJR_Eyes",
+    "M_AJR_Cloth",
+    "M_AJR_Tailoring",
+    "M_AJR_Brogues",
+    "M_AJR_Groom",
+    "M_AJR_Findings"
+  ],
+  "morph_targets": [
+    "browDownLeft",
+    "browDownRight",
+    "browInnerUp",
+    "browOuterUpLeft",
+    "browOuterUpRight",
+    "eyeBlinkLeft",
+    "eyeBlinkRight",
+    "eyeLookDown",
+    "eyeLookLeft",
+    "eyeLookRight",
+    "eyeLookUp",
+    "eyeSquintLeft",
+    "eyeSquintRight",
+    "eyeWideLeft",
+    "eyeWideRight",
+    "jawOpen",
+    "mouthFrownLeft",
+    "mouthFrownRight",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPucker",
+    "mouthSmileLeft",
+    "mouthSmileRight",
+    "mouthUpperUp",
+    "noseSneerLeft",
+    "noseSneerRight"
+  ],
+  "parent_bones": {
+    "root": null,
+    "pelvis": "root",
+    "spine_01": "pelvis",
+    "spine_02": "spine_01",
+    "spine_03": "spine_02",
+    "spine_04": "spine_03",
+    "spine_05": "spine_04",
+    "neck_01": "spine_05",
+    "neck_02": "neck_01",
+    "head": "neck_02",
+    "clavicle_l": "spine_05",
+    "upperarm_l": "clavicle_l",
+    "lowerarm_l": "upperarm_l",
+    "hand_l": "lowerarm_l",
+    "index_01_l": "hand_l",
+    "index_02_l": "index_01_l",
+    "index_03_l": "index_02_l",
+    "middle_01_l": "hand_l",
+    "middle_02_l": "middle_01_l",
+    "middle_03_l": "middle_02_l",
+    "ring_01_l": "hand_l",
+    "ring_02_l": "ring_01_l",
+    "ring_03_l": "ring_02_l",
+    "pinky_01_l": "hand_l",
+    "pinky_02_l": "pinky_01_l",
+    "pinky_03_l": "pinky_02_l",
+    "thumb_01_l": "hand_l",
+    "thumb_02_l": "thumb_01_l",
+    "thumb_03_l": "thumb_02_l",
+    "thigh_l": "pelvis",
+    "calf_l": "thigh_l",
+    "foot_l": "calf_l",
+    "ball_l": "foot_l",
+    "clavicle_r": "spine_05",
+    "upperarm_r": "clavicle_r",
+    "lowerarm_r": "upperarm_r",
+    "hand_r": "lowerarm_r",
+    "index_01_r": "hand_r",
+    "index_02_r": "index_01_r",
+    "index_03_r": "index_02_r",
+    "middle_01_r": "hand_r",
+    "middle_02_r": "middle_01_r",
+    "middle_03_r": "middle_02_r",
+    "ring_01_r": "hand_r",
+    "ring_02_r": "ring_01_r",
+    "ring_03_r": "ring_02_r",
+    "pinky_01_r": "hand_r",
+    "pinky_02_r": "pinky_01_r",
+    "pinky_03_r": "pinky_02_r",
+    "thumb_01_r": "hand_r",
+    "thumb_02_r": "thumb_01_r",
+    "thumb_03_r": "thumb_02_r",
+    "thigh_r": "pelvis",
+    "calf_r": "thigh_r",
+    "foot_r": "calf_r",
+    "ball_r": "foot_r"
+  },
+  "retarget_root": "pelvis",
+  "chains": {
+    "Root": [
+      "root",
+      "root"
+    ],
+    "Spine": [
+      "spine_01",
+      "spine_05"
+    ],
+    "Neck": [
+      "neck_01",
+      "neck_02"
+    ],
+    "Head": [
+      "head",
+      "head"
+    ],
+    "LeftClavicle": [
+      "clavicle_l",
+      "clavicle_l"
+    ],
+    "LeftArm": [
+      "upperarm_l",
+      "hand_l"
+    ],
+    "LeftLeg": [
+      "thigh_l",
+      "ball_l"
+    ],
+    "LeftThumb": [
+      "thumb_01_l",
+      "thumb_03_l"
+    ],
+    "LeftIndex": [
+      "index_01_l",
+      "index_03_l"
+    ],
+    "LeftMiddle": [
+      "middle_01_l",
+      "middle_03_l"
+    ],
+    "LeftRing": [
+      "ring_01_l",
+      "ring_03_l"
+    ],
+    "LeftPinky": [
+      "pinky_01_l",
+      "pinky_03_l"
+    ],
+    "RightClavicle": [
+      "clavicle_r",
+      "clavicle_r"
+    ],
+    "RightArm": [
+      "upperarm_r",
+      "hand_r"
+    ],
+    "RightLeg": [
+      "thigh_r",
+      "ball_r"
+    ],
+    "RightThumb": [
+      "thumb_01_r",
+      "thumb_03_r"
+    ],
+    "RightIndex": [
+      "index_01_r",
+      "index_03_r"
+    ],
+    "RightMiddle": [
+      "middle_01_r",
+      "middle_03_r"
+    ],
+    "RightRing": [
+      "ring_01_r",
+      "ring_03_r"
+    ],
+    "RightPinky": [
+      "pinky_01_r",
+      "pinky_03_r"
+    ]
+  },
+  "sha256": {
+    "Mesh/SK_AbdeljalilReal.fbx": "94919208d1d25c3ba167db69bf0f1f008ec46c2b14abb104de47a3599cd9d07c",
+    "Mesh/SK_AbdeljalilReal_LOD1.fbx": "3eb285a88041f10452da59bec7998e25aa9ce2cba8471040cc7971b64d1982b3",
+    "Mesh/SK_AbdeljalilReal_LOD2.fbx": "690519dd10eff1b055e682eb986ad0fc24d816273154a59d5dbc5c89e27024d9",
+    "Animation/A_AJR_Idle.fbx": "781dae6854b316ec2cde7159478170ad3b70a601c33b08ff7eb715ee7e541683",
+    "Animation/A_AJR_Walk_F.fbx": "ca5c1b7215a8c7bfb80099d2373da1010fe2f61712058c671bdc32d66e17fb68",
+    "Animation/A_AJR_Run_F.fbx": "488e724036de1b0b53d4d30b3a2aacc401bafd688f51b5884246b71e266aee06",
+    "Animation/A_AJR_Walk_B.fbx": "bc25772f9fa35078fb110baf1e9f14cc2dc912ff6bd9c6333e026d4ce4b17862",
+    "Animation/A_AJR_Strafe_L.fbx": "63b54e70537cf757ddd3cc79d311c27a27a4a9c5fe59c8f59ec84ff8c0b55c08",
+    "Animation/A_AJR_Strafe_R.fbx": "08b61c9b8ac5111468ff10e9636aef275847e5bfcc40701ad0ee7c214dc47c96",
+    "Animation/A_AJR_Jump_Start.fbx": "205fa03a890437083a96f24a0258c92d7b788bf1ac09f887c1f584d8b4e974b1",
+    "Animation/A_AJR_Jump_Loop.fbx": "9281c99ec9ca340ac5e98e8514ee67552d4257a626fe6a0670301ccaf8df7729",
+    "Animation/A_AJR_Jump_Land.fbx": "f3777d78eed2e2a2068595023ab134b01428203a48a937ded6f3c46787f7cc2d",
+    "Animation/A_AJR_Wave.fbx": "5927608dc537342159cd355fdd75c62c63c928d2f7dbdb9356ad7ae2776e69cc",
+    "Animation/A_AJR_Drive.fbx": "924d764a91f3b1eb791e700d1e160cc6ed2deb793d3c0d3987789b48c7a55d79",
+    "Textures/T_AJR_Face_BaseColor.png": "bd564eff73f723ab023e5f91905fcf7a2a0ce17005e413d09ffb6d7e8355e025",
+    "Textures/T_AJR_Face_Normal_DX.png": "da440144b0cf80b7a5dd0afd1808e981c756a321bb4a3c237a80aedb33c5ddf7",
+    "Textures/T_AJR_Face_ORM.png": "cf32095422e1ec05bcf704cd59acfe154860b5d9c7d3da5435630794c5b41a3a",
+    "Textures/T_AJR_Skin_BaseColor.png": "e515577fe1f33901ca6c57eb5599ecc841ecc0af30f131e69e97661429e2e288",
+    "Textures/T_AJR_Skin_Normal_DX.png": "aa8e54296be2a139ca8f7f75736d50708047620644589128c89fc3504e406ef3",
+    "Textures/T_AJR_Skin_ORM.png": "7e5602618817cc5737bc8278f5b014a510959fabd043a9fd135d48ea22ff8841",
+    "Textures/T_AJR_Eyes_BaseColor.png": "fc628c36e9663b88239b822f2c2c52d98abcea2c434ed8099f1071989f0a653a",
+    "Textures/T_AJR_Cloth_BaseColor.png": "8417d91b2d9366c08be81e31624adbc1f9d50c1e3ec717b060410fb46f9742d9",
+    "Textures/T_AJR_Cloth_Normal_DX.png": "57a9cc96da83c9b6881bfee89700daa024144decb75c62afa1f24da6a073d77e",
+    "Textures/T_AJR_Cloth_ORM.png": "1438de56ed1470674a04b6cd9287bda0250d63f7b2b25378cbfc2b25e3b50969",
+    "Textures/T_AJR_Tailoring_BaseColor.png": "999b13776b0fbff1dc1a752d5492f934586c0a4b2ad491a6e30d546c7a7df6fe",
+    "Textures/T_AJR_Tailoring_Normal_DX.png": "a857c18befa51918c0ef2fd6456689e4bda0f6f9447dbc71927b29c80d6894f9",
+    "Textures/T_AJR_Tailoring_ORM.png": "a4f2ff1392d50fceff20b7afbc9d2ccc0423cf3aa59fa043cacaa11522c7d48e",
+    "Textures/T_AJR_Brogues_BaseColor.png": "8ec18ec7b3f0586174abc2d18e44a605c126684f9864922694ff4cc64905d73a",
+    "Textures/T_AJR_Brogues_Normal_DX.png": "ca8e031fca4562c5346ceb4e6263c901d79c8b0d47781ff47261b1d319a8df37",
+    "Textures/T_AJR_Brogues_ORM.png": "0c8119997e47ca4e9eccb92f2f8b53ddfea10770a78e1194ec7d737c7795e9f8",
+    "Textures/T_AJR_Groom_BaseColor.png": "2620876ad72da18a2b2e826b8ab5b8351b5d63c74342d840f16d97d1bc0d2286",
+    "Textures/T_AJR_Groom_Normal_DX.png": "3d24dc016dae2d90c35f41ba80b1762d34f139672690853d1980b0a79c5afa01",
+    "Textures/T_AJR_Groom_ORM.png": "f1d599c8312d1b1fb62b0e6689c6e215e7ef04c9468e555ed777bf4a684185d1",
+    "Textures/T_AJR_Findings_BaseColor.png": "d007dd5c236509e1ad6338ed917d3f507d506bd13a23a4d0170e552864a514c2",
+    "Textures/T_AJR_Findings_Normal_DX.png": "1455aab5042564df208c1b17c0753804d5754c3a887f0b5788d0cad3a7ec3e28",
+    "Textures/T_AJR_Findings_ORM.png": "6d6c2d8229457348957c7c1e728a71ecd22a3e2f4bcdfea65fa3cb9e18c53ab5"
+  }
+}

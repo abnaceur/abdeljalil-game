@@ -1,0 +1,5 @@
+﻿id,sign,map_name,footprint_m2,roof_panels,model_decks,model_spaces,fitted_ramps,footprint_source,spaces
+507388171,Cinema Parking,Cinema Car Park,22914,12,3,1602,1,OSM,reconstruction
+406190403,Hypermarket Parking,Hypermarket Car Park,39679,22,3,2745,1,OSM,reconstruction
+515984669,Fashion Parking,Luxury Car Park,24180,17,3,1824,2,OSM,reconstruction
+515880862,Grand Prix Parking,Grand Prix Car Park,22373,13,3,1524,2,OSM,reconstruction

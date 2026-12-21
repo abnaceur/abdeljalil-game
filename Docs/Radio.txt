@@ -1,0 +1,26 @@
+TIDELINE • ISLAND RADIO
+
+The first three selections are existing recordings. The artists released each
+under Creative Commons CC0 1.0. The game plays loudness-normalised stereo
+copies at 44.1 kHz from the installed sound bank. It requires no connection.
+
+01   Freeway Fumes  /  Zane Little Music
+     https://opengameart.org/content/freeway-fumes
+
+02   All Night Road  /  iamoneabe
+     https://opengameart.org/content/all-night-road
+
+03   Hot Roadway  /  MintoDog
+     https://opengameart.org/content/hot-roadway
+
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+04   Causeway  /  Tideline
+     The original driving music.
+
+05   Island Breeze  /  Tideline
+     The original title music.
+
+Use the left and right bracket keys to change tracks. Press N to switch
+the radio off or on. On a controller, D-pad right plays the next track and
+D-pad up switches the radio off or on. Music volume is in Settings.

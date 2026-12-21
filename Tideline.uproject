@@ -1,0 +1,19 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.6",
+    "Category": "Games",
+    "Description": "Tideline | Abu Dhabi Islands with Abdeljalil and Nora",
+    "Modules": [
+        {"Name":"Tideline","Type":"Runtime","LoadingPhase":"Default"}
+    ],
+    "Plugins": [
+        {"Name":"PythonScriptPlugin","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"EditorScriptingUtilities","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"SequencerScripting","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"IKRig","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"ProceduralMeshComponent","Enabled":true},
+        {"Name":"AndroidFileServer","Enabled":false},
+        {"Name":"ModelingToolsEditorMode","Enabled":false}
+    ],
+    "TargetPlatforms": ["Linux","Windows"]
+}

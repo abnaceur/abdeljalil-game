@@ -1,0 +1,65 @@
+TIDELINE
+Abu Dhabi Islands • Al Maryah, Al Reem, Mina Zayed, Saadiyat and Yas
+
+The playable Abdeljalil model, rig, expressions, material maps and original
+movement are from the supplied Abdeljalil_Realistic_UE5 project. The driving
+and unarmed animations were fitted to this rig for Tideline. The island scenery,
+materials, parking layout and street network use the supplied Abu Dhabi Waterfront UE 5.6
+environment and the supplied Abu Dhabi Islands GP04 layout. For sources and
+attribution see Waterfront-Credits.md and ../Raw/Expansion/References.md.
+The additional geographic data and street tables are in ../Raw/Expansion.
+See ../Raw/Expansion/Noto-LICENSE.txt for the bilingual venue lettering.
+The vehicles, assignments, characters and events are fictional.
+The Formula cars, helmeted drivers, liveries and championship were created
+for Tideline. The race follows the GP04 Yas Marina route, road edges, grid
+and finish stripe. The route survey is in Raw/Expansion/Yas_Circuit.csv.
+
+The upper Al Maryah Boulevard block uses original storefronts, street
+furniture, palms, landscaping and bilingual Noto lettering. The street's
+day and night reflections were captured in Tideline. Surface and leaf
+textures come from Poly Haven under CC0 (https://polyhaven.com/license).
+
+Clean Asphalt · Dimitrios Savva
+https://polyhaven.com/a/clean_asphalt
+Asphalt 02 · Rob Tuytel
+https://polyhaven.com/a/asphalt_02
+Concrete Pavement · Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement
+Black Walnut Veneer 02 · Jenelle van Heerden
+https://polyhaven.com/a/black_walnut_veneer_02
+Marble 01 · Rob Tuytel
+https://polyhaven.com/a/marble_01
+Shrub 01 · Rico Cilliers
+https://polyhaven.com/a/shrub_01
+
+Nora comes from the supplied Nora_Light Blender project, including the
+original face sculpt, curls, floral blouse, pinafore, bracelet, shoes, rig
+and greeting. Her running and seated motions, clothing adjustment and
+passenger seat were created for Tideline. The skin and base anatomy use
+the MakeHuman sources credited below.
+
+The original theme, driving score and game effects were made for Tideline.
+See Radio.txt for the three additional recordings, artists and licences.
+
+Character and pedestrian sources include the MakeHuman hm08 surface, morphs
+and weights, the MakeHuman system assets for garments and footwear, and
+Mindfront's Aksel skin, distributed under CC0. Source headers credit Data
+Collection AB, Joel Palmius and Jonas Hauquier. The game includes adaptations
+of the male casual suits 01–06, female casual suit 01 and shoes 01, 04–06.
+https://github.com/makehumancommunity/mpfb2/tree/232321450cb8f1090efb30dd70465c6749dc94d6/src/mpfb/data
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://static.makehumancommunity.org/assets/assetpacks/skins02.html
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Map data © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+
+The adapted geographic database is available under the Open Database
+License 1.0. https://opendatacommons.org/licenses/odbl/1-0/
+The package provides projected OpenStreetMap extracts under Docs/Map/Source
+and map data in Docs/Map. World, routes, drives, collision hulls and camera
+paths are in Raw/Islands. The map was adapted for play and is
+unsuitable for real-world navigation.
+
+Noto Sans Display, Noto Sans Arabic and Noto Serif use the SIL Open Font License. See Noto-LICENSE.txt.
+The Linux companion uses SDL2, GLM and zlib. See the bundled licence texts.

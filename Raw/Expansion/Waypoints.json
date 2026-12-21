@@ -1,0 +1,306 @@
+[
+  {
+    "key": "One",
+    "label": "ADGM Square",
+    "source": "01",
+    "position": "-10500.0000,9800.0000,342.0000",
+    "rotation": "0.000000,-53.700000,0.000000",
+    "facing": "6.000000,-53.700000,0.000000"
+  },
+  {
+    "key": "Two",
+    "label": "The Galleria",
+    "source": "G1",
+    "position": "12700.7000,129.7000,1118.8000",
+    "rotation": "0.000000,-168.224130,0.000000",
+    "facing": "2.874406,-168.224130,0.000000"
+  },
+  {
+    "key": "Three",
+    "label": "Gate Towers",
+    "source": "07",
+    "position": "204100.0000,70100.0000,348.5000",
+    "rotation": "0.000000,-53.000000,0.000000",
+    "facing": "24.000000,-53.000000,0.000000"
+  },
+  {
+    "key": "Four",
+    "label": "Shams Boutik",
+    "source": "B1",
+    "position": "198469.0474,43575.5454,358.8000",
+    "rotation": "0.000000,-120.143436,0.000000",
+    "facing": "3.337037,-120.143436,0.000000"
+  },
+  {
+    "key": "Five",
+    "label": "Mangrove Place",
+    "source": "M1",
+    "position": "212364.3279,26368.3613,358.8000",
+    "rotation": "0.000000,-69.200931,0.000000",
+    "facing": "5.729501,-69.200931,0.000000"
+  },
+  {
+    "key": "Six",
+    "label": "42 Abu Dhabi",
+    "source": "C1",
+    "position": "-227032.3287,-182945.6501,358.8000",
+    "rotation": "0.000000,-134.157558,0.000000",
+    "facing": "8.286376,-134.157558,0.000000"
+  },
+  {
+    "key": "Seven",
+    "label": "Computer cluster",
+    "source": "C4",
+    "position": "-228686.1895,-184530.1095,358.8000",
+    "rotation": "0.000000,-133.250215,0.000000",
+    "facing": "0.482961,-133.250215,0.000000"
+  },
+  {
+    "key": "Eight",
+    "label": "Fish Market",
+    "source": "F1",
+    "position": "-139467.8824,-127141.7086,358.8000",
+    "rotation": "0.000000,-137.662828,0.000000",
+    "facing": "5.033694,-137.662828,0.000000"
+  },
+  {
+    "key": "Nine",
+    "label": "Marsa Mina",
+    "source": "13",
+    "position": "-122319.5312,-299545.2637,355.3000",
+    "rotation": "0.000000,113.480000,0.000000",
+    "facing": "6.000000,113.480000,0.000000"
+  },
+  {
+    "key": "Zero",
+    "label": "Cruise Terminal",
+    "source": "T1",
+    "position": "-110258.1145,-300132.7241,358.8000",
+    "rotation": "0.000000,-34.179476,0.000000",
+    "facing": "6.172197,-34.179476,0.000000"
+  },
+  {
+    "key": "T",
+    "label": "421 Arts Campus",
+    "source": "A1",
+    "position": "-203637.3965,-162164.1282,358.8000",
+    "rotation": "0.000000,47.404935,0.000000",
+    "facing": "3.409288,47.404935,0.000000"
+  },
+  {
+    "key": "P",
+    "label": "Water garden",
+    "source": "02",
+    "position": "-5400.0000,-0.0000,342.0000",
+    "rotation": "0.000000,0.000000,0.000000",
+    "facing": "8.000000,0.000000,0.000000"
+  },
+  {
+    "key": "R",
+    "label": "Reem Central Park",
+    "source": "10",
+    "position": "180100.0000,-46100.0000,361.3000",
+    "rotation": "0.000000,-46.000000,0.000000",
+    "facing": "4.000000,-46.000000,0.000000"
+  },
+  {
+    "key": "F",
+    "label": "Al Fay Park",
+    "source": "11",
+    "position": "181800.0000,86300.0000,361.3000",
+    "rotation": "0.000000,-6.000000,0.000000",
+    "facing": "4.000000,-6.000000,0.000000"
+  },
+  {
+    "key": "K",
+    "label": "Auditorium",
+    "source": "C9",
+    "position": "-231256.1899,-187810.9317,358.8000",
+    "rotation": "0.000000,-76.744405,0.000000",
+    "facing": "3.678830,-76.744405,0.000000"
+  },
+  {
+    "key": "L",
+    "label": "Café",
+    "source": "C6",
+    "position": "-230032.1717,-183933.8254,358.8000",
+    "rotation": "0.000000,145.298019,0.000000",
+    "facing": "0.497788,145.298019,0.000000"
+  },
+  {
+    "key": "Ctrl+Zero",
+    "label": "Hidd Al Saadiyat • coastal lane",
+    "source": "Hidd",
+    "position": "690525.2742,-857397.7492,351.4000",
+    "rotation": "0.000000,-68.060876,0.000000",
+    "facing": "1.960098,-68.060876,0.000000"
+  },
+  {
+    "key": "Ctrl+Seven",
+    "label": "NYU Abu Dhabi • main entrance",
+    "source": "NYU",
+    "position": "426838.7042,-295658.0316,367.0000",
+    "rotation": "0.000000,-50.886732,0.000000",
+    "facing": "3.506737,-50.886732,0.000000"
+  },
+  {
+    "key": "Ctrl+Two",
+    "label": "Zayed National Museum • garden",
+    "source": "Zayed",
+    "position": "132979.2777,-365787.3615,362.0000",
+    "rotation": "0.000000,-43.917268,0.000000",
+    "facing": "14.438635,-43.917268,0.000000"
+  },
+  {
+    "key": "Shift+One",
+    "label": "Ferrari World • ticket hall",
+    "source": "FerrariWorld",
+    "position": "2225983.3370,-66600.9796,1136.4000",
+    "rotation": "0.000000,104.174194,0.000000",
+    "facing": "6.959006,104.174194,0.000000"
+  },
+  {
+    "key": "Alt+One",
+    "label": "Ferrari World • main plaza",
+    "source": "FerrariHub",
+    "position": "2223582.4580,-59139.0902,1137.0000",
+    "rotation": "0.000000,92.591730,0.000000",
+    "facing": "9.431005,92.591730,0.000000"
+  },
+  {
+    "key": "Ctrl+Three",
+    "label": "Guggenheim Abu Dhabi • pavilion",
+    "source": "Guggenheim",
+    "position": "69541.9935,-417527.9367,365.0000",
+    "rotation": "0.000000,-118.323766,0.000000",
+    "facing": "12.832752,-118.323766,0.000000"
+  },
+  {
+    "key": "Ctrl+One",
+    "label": "Louvre Abu Dhabi • arrival",
+    "source": "Louvre",
+    "position": "78603.1796,-360204.3131,365.0000",
+    "rotation": "0.000000,-144.535718,0.000000",
+    "facing": "6.271347,-144.535718,0.000000"
+  },
+  {
+    "key": "Ctrl+Eight",
+    "label": "Mamsha Al Saadiyat • promenade",
+    "source": "Mamsha",
+    "position": "154642.3985,-439596.4795,367.0000",
+    "rotation": "0.000000,160.673688,0.000000",
+    "facing": "3.459510,160.673688,0.000000"
+  },
+  {
+    "key": "Ctrl+Four",
+    "label": "Natural History Museum • entry garden",
+    "source": "NaturalHistory",
+    "position": "117173.5929,-324599.9139,362.0000",
+    "rotation": "0.000000,120.906067,0.000000",
+    "facing": "10.567539,120.906067,0.000000"
+  },
+  {
+    "key": "Ctrl+Five",
+    "label": "teamLab Phenomena • entrance court",
+    "source": "Phenomena",
+    "position": "126490.2341,-309736.4439,364.0000",
+    "rotation": "0.000000,38.021365,0.000000",
+    "facing": "13.070392,38.021365,0.000000"
+  },
+  {
+    "key": "Ctrl+Nine",
+    "label": "The St. Regis • arrival",
+    "source": "StRegis",
+    "position": "299976.4769,-442600.9362,364.0000",
+    "rotation": "0.000000,-76.282599,0.000000",
+    "facing": "10.104481,-76.282599,0.000000"
+  },
+  {
+    "key": "Ctrl+Six",
+    "label": "Abrahamic Family House • garden",
+    "source": "FamilyHouse",
+    "position": "136903.2182,-346994.3362,913.0000",
+    "rotation": "0.000000,48.289772,0.000000",
+    "facing": "10.307915,48.289772,0.000000"
+  },
+  {
+    "key": "Shift+Four",
+    "label": "SeaWorld • park entrance",
+    "source": "SeaWorld",
+    "position": "2331916.6666,-103751.5114,381.5000",
+    "rotation": "0.000000,24.053554,0.000000",
+    "facing": "9.196878,24.053554,0.000000"
+  },
+  {
+    "key": "Alt+Six",
+    "label": "Endless Ocean • observation deck",
+    "source": "SWEndless",
+    "position": "2338466.6601,-82339.3700,1122.6000",
+    "rotation": "0.000000,55.298774,0.000000",
+    "facing": "18.655502,55.298774,0.000000"
+  },
+  {
+    "key": "Alt+Four",
+    "label": "One Ocean • the globe",
+    "source": "OneOcean",
+    "position": "2340842.6251,-89130.9490,1121.1000",
+    "rotation": "0.000000,63.574571,0.000000",
+    "facing": "16.242636,63.574571,0.000000"
+  },
+  {
+    "key": "Alt+Eight",
+    "label": "Manta • loading gates",
+    "source": "SWMantaStation",
+    "position": "2357114.8428,-83776.7646,1354.8000",
+    "rotation": "0.000000,-109.561530,0.000000",
+    "facing": "1.898140,-109.561530,0.000000"
+  },
+  {
+    "key": "Shift+Two",
+    "label": "Warner Bros. World • entrance",
+    "source": "WarnerWorld",
+    "position": "2131540.3295,-117899.6222,373.6000",
+    "rotation": "0.000000,-57.385243,0.000000",
+    "facing": "10.977860,-57.385243,0.000000"
+  },
+  {
+    "key": "Alt+Five",
+    "label": "Gotham City • Monarch Theater",
+    "source": "WBGotham",
+    "position": "2140476.3653,-144184.3043,387.0000",
+    "rotation": "0.000000,-139.694834,0.000000",
+    "facing": "8.421176,-139.694834,0.000000"
+  },
+  {
+    "key": "Alt+Two",
+    "label": "Warner Bros. Plaza • fountain avenue",
+    "source": "WBPlaza",
+    "position": "2139007.0051,-129616.7915,382.5000",
+    "rotation": "0.000000,-57.396843,0.000000",
+    "facing": "2.534087,-57.396843,0.000000"
+  },
+  {
+    "key": "Shift+Three",
+    "label": "Yas Waterworld • gatehouse",
+    "source": "YasWaterworld",
+    "position": "2145689.9797,-108260.4233,359.3000",
+    "rotation": "0.000000,14.969965,0.000000",
+    "facing": "12.338060,14.969965,0.000000"
+  },
+  {
+    "key": "Alt+Seven",
+    "label": "Matamir • overlook",
+    "source": "WWMatTop",
+    "position": "2168537.9410,-58167.8761,4533.9000",
+    "rotation": "0.000000,-179.124595,0.000000",
+    "facing": "-18.808156,-179.124595,0.000000"
+  },
+  {
+    "key": "Alt+Three",
+    "label": "Souk Al Jewana • shaded hall",
+    "source": "WWSouk",
+    "position": "2150458.7879,-101894.0120,392.6000",
+    "rotation": "0.000000,87.309295,0.000000",
+    "facing": "6.231980,87.309295,0.000000"
+  }
+]

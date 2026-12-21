@@ -1,0 +1,29 @@
+#pragma once
+#include "DriveTypes.h"
+
+namespace td::maryah {
+inline constexpr V shore[]={
+#include "MaryahShore.inl"
+};
+// Metres, positive on land. The two decks, gardens and all five bridges use
+// the same horizontal frame. Never switch abruptly halfway across the quay.
+inline float inland(V pos){
+    const V p=pos.xy();
+    float d=1e20f;
+    bool inside=false;
+    V a=shore[std::size(shore)-1];
+    for(const V b:shore){
+        const V e=b-a;
+        if((a.y>p.y)!=(b.y>p.y)&&p.x<a.x+e.x*(p.y-a.y)/e.y)inside=!inside;
+        const float t=sat((p-a).dot(e)/std::max(.000001f,e.len2()));
+        d=std::min(d,distance2(p,a+e*t));
+        a=b;
+    }
+    return (inside?1.f:-1.f)*std::sqrt(d);
+}
+inline float weight(V p){
+    const float extent=std::min(575.f,178.f+std::max(0.f,p.z-24.f)*2.8f);
+    if(p.x < -192-extent||p.x > 560+extent||p.y < -1371-extent||p.y > 1099+extent)return 0;
+    return smooth((inland(p)+extent)/(extent*.68f));
+}
+}

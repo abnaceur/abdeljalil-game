@@ -1,0 +1,1701 @@
+{
+  "schema": 1,
+  "units": "Unreal centimetres and degrees. Eye and target are in Blender metres.",
+  "state": "Open",
+  "entries": [
+    {
+      "code": "Mangrove",
+      "name": "Mangrove Place reception",
+      "place": "13",
+      "origin": [
+        212684.8952,
+        25521.7807,
+        256.8
+      ],
+      "yaw": -70.273007,
+      "width": 234.0,
+      "height": 269.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_MangroveSliderLeft",
+          "side": "left",
+          "open": [
+            212518.0007,
+            25461.9351,
+            256.8
+          ],
+          "closed": [
+            212628.6989,
+            25501.6297,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_MangroveSliderRight",
+          "side": "right",
+          "open": [
+            212851.7898,
+            25581.6264,
+            256.8
+          ],
+          "closed": [
+            212741.0915,
+            25541.9318,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "code": "Boutik",
+      "name": "Shams Boutik street entrance",
+      "place": "14",
+      "origin": [
+        198122.9337,
+        42971.7891,
+        256.8
+      ],
+      "yaw": -127.678387,
+      "width": 276.0,
+      "height": 304.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_BoutikSliderLeft",
+          "side": "left",
+          "open": [
+            197957.6781,
+            43099.4136,
+            256.8
+          ],
+          "closed": [
+            198067.3736,
+            43014.6973,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_BoutikSliderRight",
+          "side": "right",
+          "open": [
+            198288.1894,
+            42844.1645,
+            256.8
+          ],
+          "closed": [
+            198178.4938,
+            42928.8808,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "code": "BoutikPlaza",
+      "name": "Shams Boutik palm court",
+      "place": "14",
+      "origin": [
+        191655.2771,
+        46114.2398,
+        256.8
+      ],
+      "yaw": -24.702115,
+      "width": 276.0,
+      "height": 304.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_BoutikPlazaSliderLeft",
+          "side": "left",
+          "open": [
+            191568.0195,
+            45924.5466,
+            256.8
+          ],
+          "closed": [
+            191625.9405,
+            46050.4637,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_BoutikPlazaSliderRight",
+          "side": "right",
+          "open": [
+            191742.5348,
+            46303.9331,
+            256.8
+          ],
+          "closed": [
+            191684.6137,
+            46178.016,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "B3",
+        "B4"
+      ]
+    },
+    {
+      "code": "Galleria",
+      "name": "The Galleria main entrance",
+      "place": "03",
+      "origin": [
+        12303.9,
+        0.0,
+        1016.8
+      ],
+      "yaw": -180.0,
+      "width": 328.0,
+      "height": 305.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_GalleriaSliderLeft",
+          "side": "left",
+          "open": [
+            12303.9,
+            247.8,
+            1016.8
+          ],
+          "closed": [
+            12303.9,
+            83.2,
+            1016.8
+          ]
+        },
+        {
+          "asset": "SM_AM_GalleriaSliderRight",
+          "side": "right",
+          "open": [
+            12303.9,
+            -247.8,
+            1016.8
+          ],
+          "closed": [
+            12303.9,
+            -83.2,
+            1016.8
+          ]
+        }
+      ],
+      "visits": [
+        "G1",
+        "G2"
+      ]
+    },
+    {
+      "code": "GalleriaSquare",
+      "name": "The Galleria at ADGM Square",
+      "place": "03",
+      "origin": [
+        2716.1,
+        0.0,
+        1016.8
+      ],
+      "yaw": -0.0,
+      "width": 328.0,
+      "height": 305.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_GalleriaSquareSliderLeft",
+          "side": "left",
+          "open": [
+            2716.1,
+            -247.8,
+            1016.8
+          ],
+          "closed": [
+            2716.1,
+            -83.2,
+            1016.8
+          ]
+        },
+        {
+          "asset": "SM_AM_GalleriaSquareSliderRight",
+          "side": "right",
+          "open": [
+            2716.1,
+            247.8,
+            1016.8
+          ],
+          "closed": [
+            2716.1,
+            83.2,
+            1016.8
+          ]
+        }
+      ],
+      "visits": [
+        "G3",
+        "G4"
+      ]
+    },
+    {
+      "code": "GalleriaMarket",
+      "name": "The Galleria Market Street",
+      "place": "03",
+      "origin": [
+        15890.1,
+        0.0,
+        1016.8
+      ],
+      "yaw": -0.0,
+      "width": 330.0,
+      "height": 318.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_GalleriaMarketSliderLeft",
+          "side": "left",
+          "open": [
+            15890.1,
+            -249.3,
+            1016.8
+          ],
+          "closed": [
+            15890.1,
+            -83.7,
+            1016.8
+          ]
+        },
+        {
+          "asset": "SM_AM_GalleriaMarketSliderRight",
+          "side": "right",
+          "open": [
+            15890.1,
+            249.3,
+            1016.8
+          ],
+          "closed": [
+            15890.1,
+            83.7,
+            1016.8
+          ]
+        }
+      ],
+      "visits": [
+        "G5",
+        "G6"
+      ]
+    },
+    {
+      "code": "GalleriaEast",
+      "name": "The Galleria east entrance",
+      "place": "03",
+      "origin": [
+        28009.9,
+        0.0,
+        1016.8
+      ],
+      "yaw": -180.0,
+      "width": 330.0,
+      "height": 318.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_GalleriaEastSliderLeft",
+          "side": "left",
+          "open": [
+            28009.9,
+            249.3,
+            1016.8
+          ],
+          "closed": [
+            28009.9,
+            83.7,
+            1016.8
+          ]
+        },
+        {
+          "asset": "SM_AM_GalleriaEastSliderRight",
+          "side": "right",
+          "open": [
+            28009.9,
+            -249.3,
+            1016.8
+          ],
+          "closed": [
+            28009.9,
+            -83.7,
+            1016.8
+          ]
+        }
+      ],
+      "visits": [
+        "G7",
+        "G8"
+      ]
+    },
+    {
+      "code": "Campus",
+      "name": "42 Abu Dhabi main entrance",
+      "place": "27",
+      "origin": [
+        -227693.6506,
+        -183626.0184,
+        256.8
+      ],
+      "yaw": -135.074419,
+      "width": 228.8,
+      "height": 259.2,
+      "leaves": [
+        {
+          "asset": "SM_AM_CampusSliderLeft",
+          "side": "left",
+          "open": [
+            -227816.1036,
+            -183503.2469,
+            256.8
+          ],
+          "closed": [
+            -227734.892,
+            -183584.6698,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_CampusSliderRight",
+          "side": "right",
+          "open": [
+            -227571.1977,
+            -183748.7899,
+            256.8
+          ],
+          "closed": [
+            -227652.4093,
+            -183667.3671,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "CA",
+        "CP",
+        "CW",
+        "CQ"
+      ]
+    },
+    {
+      "code": "CampusSide",
+      "name": "42 Abu Dhabi courtyard entrance",
+      "place": "27",
+      "origin": [
+        -231697.9379,
+        -184013.9691,
+        256.8
+      ],
+      "yaw": -45.074419,
+      "width": 221.8,
+      "height": 253.1,
+      "leaves": [
+        {
+          "asset": "SM_AM_CampusSideSliderLeft",
+          "side": "left",
+          "open": [
+            -231816.9923,
+            -184132.7146,
+            256.8
+          ],
+          "closed": [
+            -231738.0475,
+            -184053.9747,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_CampusSideSliderRight",
+          "side": "right",
+          "open": [
+            -231578.8836,
+            -183895.2236,
+            256.8
+          ],
+          "closed": [
+            -231657.8283,
+            -183973.9636,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "CB",
+        "CC"
+      ]
+    },
+    {
+      "code": "FishWest",
+      "name": "Mina Fish Market · west doors",
+      "place": "29",
+      "origin": [
+        -139994.8625,
+        -127621.9878,
+        256.8
+      ],
+      "yaw": -135.10639,
+      "width": 235.4,
+      "height": 261.7,
+      "leaves": [
+        {
+          "asset": "SM_AM_FishWestSliderLeft",
+          "side": "left",
+          "open": [
+            -140120.7406,
+            -127495.6414,
+            256.8
+          ],
+          "closed": [
+            -140037.2454,
+            -127579.4473,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_FishWestSliderRight",
+          "side": "right",
+          "open": [
+            -139868.9844,
+            -127748.3343,
+            256.8
+          ],
+          "closed": [
+            -139952.4797,
+            -127664.5283,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "F1",
+        "F3"
+      ]
+    },
+    {
+      "code": "FishEast",
+      "name": "Mina Fish Market · east doors",
+      "place": "29",
+      "origin": [
+        -139540.8967,
+        -128077.6426,
+        256.8
+      ],
+      "yaw": -135.10639,
+      "width": 235.4,
+      "height": 261.7,
+      "leaves": [
+        {
+          "asset": "SM_AM_FishEastSliderLeft",
+          "side": "left",
+          "open": [
+            -139666.7748,
+            -127951.2962,
+            256.8
+          ],
+          "closed": [
+            -139583.2796,
+            -128035.1021,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_FishEastSliderRight",
+          "side": "right",
+          "open": [
+            -139415.0186,
+            -128203.9891,
+            256.8
+          ],
+          "closed": [
+            -139498.5139,
+            -128120.1832,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "code": "Arts",
+      "name": "421 Arts Campus",
+      "place": "30",
+      "origin": [
+        -203086.2129,
+        -161558.7063,
+        256.8
+      ],
+      "yaw": 44.793475,
+      "width": 244.2,
+      "height": 273.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_ArtsSliderLeft",
+          "side": "left",
+          "open": [
+            -202955.9058,
+            -161689.9562,
+            256.8
+          ],
+          "closed": [
+            -203042.3545,
+            -161602.8821,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_ArtsSliderRight",
+          "side": "right",
+          "open": [
+            -203216.5201,
+            -161427.4563,
+            256.8
+          ],
+          "closed": [
+            -203130.0714,
+            -161514.5305,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "code": "Passenger",
+      "name": "Abu Dhabi Cruise Terminal",
+      "place": "31",
+      "origin": [
+        -109402.8159,
+        -300719.1312,
+        256.8
+      ],
+      "yaw": -37.829554,
+      "width": 284.8,
+      "height": 298.0,
+      "leaves": [
+        {
+          "asset": "SM_AM_PassengerSliderLeft",
+          "side": "left",
+          "open": [
+            -109534.9239,
+            -300889.2625,
+            256.8
+          ],
+          "closed": [
+            -109447.2199,
+            -300776.3155,
+            256.8
+          ]
+        },
+        {
+          "asset": "SM_AM_PassengerSliderRight",
+          "side": "right",
+          "open": [
+            -109270.7079,
+            -300548.9999,
+            256.8
+          ],
+          "closed": [
+            -109358.4119,
+            -300661.9469,
+            256.8
+          ]
+        }
+      ],
+      "visits": [
+        "T1",
+        "T2",
+        "T3"
+      ]
+    }
+  ],
+  "visits": [
+    {
+      "code": "M1",
+      "name": "Mangrove Place · portico",
+      "area": "Al Reem",
+      "entrance": "Mangrove",
+      "place": "13",
+      "eye": [
+        2123.643279,
+        -263.683613,
+        4.218
+      ],
+      "target": [
+        2126.679845,
+        -255.689404,
+        5.076
+      ],
+      "lens": 17.3,
+      "position": [
+        212364.3279,
+        26368.3613,
+        358.8
+      ],
+      "yaw": -69.200931,
+      "pitch": 5.729501,
+      "level": 2.568
+    },
+    {
+      "code": "M2",
+      "name": "Mangrove Place · glass doors",
+      "area": "Al Reem",
+      "entrance": "Mangrove",
+      "place": "13",
+      "eye": [
+        2124.179392,
+        -260.529459,
+        4.218
+      ],
+      "target": [
+        2127.223283,
+        -254.173893,
+        4.342
+      ],
+      "lens": 22.8,
+      "position": [
+        212417.9392,
+        26052.9459,
+        358.8
+      ],
+      "yaw": -64.408698,
+      "pitch": 1.008098,
+      "level": 2.568
+    },
+    {
+      "code": "M3",
+      "name": "Mangrove Place · reception desk",
+      "area": "Al Reem",
+      "entrance": "Mangrove",
+      "place": "13",
+      "eye": [
+        2129.21583,
+        -252.261202,
+        4.218
+      ],
+      "target": [
+        2124.895309,
+        -246.261761,
+        4.229
+      ],
+      "lens": 20.2,
+      "position": [
+        212921.583,
+        25226.1202,
+        358.8
+      ],
+      "yaw": -125.759695,
+      "pitch": 0.085247,
+      "level": 2.568
+    },
+    {
+      "code": "M4",
+      "name": "Mangrove Place · lift hall",
+      "area": "Al Reem",
+      "entrance": "Mangrove",
+      "place": "13",
+      "eye": [
+        2132.843497,
+        -246.9351,
+        4.218
+      ],
+      "target": [
+        2131.405043,
+        -241.306216,
+        4.224
+      ],
+      "lens": 19.8,
+      "position": [
+        213284.3497,
+        24693.51,
+        358.8
+      ],
+      "yaw": -104.335067,
+      "pitch": 0.059172,
+      "level": 2.568
+    },
+    {
+      "code": "M5",
+      "name": "Mangrove Place · lobby",
+      "area": "Al Reem",
+      "entrance": "Mangrove",
+      "place": "13",
+      "eye": [
+        2131.845598,
+        -244.660795,
+        4.218
+      ],
+      "target": [
+        2126.295789,
+        -250.601149,
+        4.275
+      ],
+      "lens": 19.14,
+      "position": [
+        213184.5598,
+        24466.0795,
+        358.8
+      ],
+      "yaw": 133.053294,
+      "pitch": 0.401725,
+      "level": 2.568
+    },
+    {
+      "code": "B1",
+      "name": "Shams Boutik · street door",
+      "area": "Al Reem",
+      "entrance": "Boutik",
+      "place": "14",
+      "eye": [
+        1984.690474,
+        -435.755454,
+        4.218
+      ],
+      "target": [
+        1980.677154,
+        -428.844195,
+        4.684
+      ],
+      "lens": 19.21,
+      "position": [
+        198469.0474,
+        43575.5454,
+        358.8
+      ],
+      "yaw": -120.143436,
+      "pitch": 3.337037,
+      "level": 2.568
+    },
+    {
+      "code": "B2",
+      "name": "Shams Boutik · café",
+      "area": "Al Reem",
+      "entrance": "Boutik",
+      "place": "14",
+      "eye": [
+        1980.965998,
+        -427.456181,
+        4.218
+      ],
+      "target": [
+        1974.986608,
+        -424.366645,
+        4.331
+      ],
+      "lens": 19.811,
+      "position": [
+        198096.5998,
+        42745.6181,
+        358.8
+      ],
+      "yaw": -152.674709,
+      "pitch": 0.961876,
+      "level": 2.568
+    },
+    {
+      "code": "B3",
+      "name": "Shams Boutik · palm court",
+      "area": "Al Reem",
+      "entrance": "BoutikPlaza",
+      "place": "14",
+      "eye": [
+        1912.778522,
+        -464.210404,
+        4.218
+      ],
+      "target": [
+        1917.859365,
+        -460.563388,
+        4.365
+      ],
+      "lens": 17.712,
+      "position": [
+        191277.8522,
+        46421.0404,
+        358.8
+      ],
+      "yaw": -35.670685,
+      "pitch": 1.346432,
+      "level": 2.568
+    },
+    {
+      "code": "B4",
+      "name": "Shams Boutik · shop windows",
+      "area": "Al Reem",
+      "entrance": "BoutikPlaza",
+      "place": "14",
+      "eye": [
+        1928.168786,
+        -454.243786,
+        4.218
+      ],
+      "target": [
+        1941.572865,
+        -445.637693,
+        4.536
+      ],
+      "lens": 20.144,
+      "position": [
+        192816.8786,
+        45424.3786,
+        358.8
+      ],
+      "yaw": -32.702503,
+      "pitch": 1.143675,
+      "level": 2.568
+    },
+    {
+      "code": "G1",
+      "name": "The Galleria · main door",
+      "area": "Al Maryah",
+      "entrance": "Galleria",
+      "place": "03",
+      "eye": [
+        127.007,
+        -1.297,
+        11.818
+      ],
+      "target": [
+        120.066,
+        0.15,
+        12.174
+      ],
+      "lens": 17.519,
+      "position": [
+        12700.7,
+        129.7,
+        1118.8
+      ],
+      "yaw": -168.22413,
+      "pitch": 2.874406,
+      "level": 10.168
+    },
+    {
+      "code": "G2",
+      "name": "The Galleria · great room",
+      "area": "Al Maryah",
+      "entrance": "Galleria",
+      "place": "03",
+      "eye": [
+        119.17,
+        1.26,
+        11.818
+      ],
+      "target": [
+        101.374,
+        0.244,
+        15.365
+      ],
+      "lens": 19.01,
+      "position": [
+        11917.0,
+        -126.0,
+        1118.8
+      ],
+      "yaw": 176.732446,
+      "pitch": 11.254302,
+      "level": 10.168
+    },
+    {
+      "code": "G3",
+      "name": "The Galleria · square door",
+      "area": "Al Maryah",
+      "entrance": "GalleriaSquare",
+      "place": "03",
+      "eye": [
+        23.228,
+        -1.972,
+        11.818
+      ],
+      "target": [
+        29.35,
+        0.299,
+        12.094
+      ],
+      "lens": 18.309,
+      "position": [
+        2322.8,
+        197.2,
+        1118.8
+      ],
+      "yaw": -20.352698,
+      "pitch": 2.420379,
+      "level": 10.168
+    },
+    {
+      "code": "G4",
+      "name": "The Galleria · diagrid",
+      "area": "Al Maryah",
+      "entrance": "GalleriaSquare",
+      "place": "03",
+      "eye": [
+        64.354,
+        2.437,
+        11.818
+      ],
+      "target": [
+        74.355,
+        -2.207,
+        15.137
+      ],
+      "lens": 19.51,
+      "position": [
+        6435.4,
+        -243.7,
+        1118.8
+      ],
+      "yaw": 24.907967,
+      "pitch": 16.751709,
+      "level": 10.168
+    },
+    {
+      "code": "G5",
+      "name": "The Galleria · Market Street",
+      "area": "Al Maryah",
+      "entrance": "GalleriaMarket",
+      "place": "03",
+      "eye": [
+        153.544,
+        -0.12,
+        11.818
+      ],
+      "target": [
+        160.599,
+        -0.229,
+        12.342
+      ],
+      "lens": 17.848,
+      "position": [
+        15354.4,
+        12.0,
+        1118.8
+      ],
+      "yaw": 0.885151,
+      "pitch": 4.247257,
+      "level": 10.168
+    },
+    {
+      "code": "G6",
+      "name": "The Galleria · lantern court",
+      "area": "Al Maryah",
+      "entrance": "GalleriaMarket",
+      "place": "03",
+      "eye": [
+        171.23,
+        2.577,
+        11.818
+      ],
+      "target": [
+        187.13,
+        -1.24,
+        14.194
+      ],
+      "lens": 19.301,
+      "position": [
+        17123.0,
+        -257.7,
+        1118.8
+      ],
+      "yaw": 13.49914,
+      "pitch": 8.267536,
+      "level": 10.168
+    },
+    {
+      "code": "G7",
+      "name": "The Galleria · east door",
+      "area": "Al Maryah",
+      "entrance": "GalleriaEast",
+      "place": "03",
+      "eye": [
+        285.475,
+        1.579,
+        11.818
+      ],
+      "target": [
+        278.313,
+        -0.41,
+        12.357
+      ],
+      "lens": 18.205,
+      "position": [
+        28547.5,
+        -157.9,
+        1118.8
+      ],
+      "yaw": 164.47919,
+      "pitch": 4.14748,
+      "level": 10.168
+    },
+    {
+      "code": "G8",
+      "name": "The Galleria · shops",
+      "area": "Al Maryah",
+      "entrance": "GalleriaEast",
+      "place": "03",
+      "eye": [
+        246.273,
+        2.74,
+        11.818
+      ],
+      "target": [
+        233.665,
+        -4.772,
+        13.369
+      ],
+      "lens": 21.313,
+      "position": [
+        24627.3,
+        -274.0,
+        1118.8
+      ],
+      "yaw": 149.212999,
+      "pitch": 6.032687,
+      "level": 10.168
+    },
+    {
+      "code": "C1",
+      "name": "42 Abu Dhabi · Al Yamyam Street",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2270.323287,
+        1829.456501,
+        4.218
+      ],
+      "target": [
+        -2278.029044,
+        1837.392258,
+        5.829
+      ],
+      "lens": 20.1,
+      "position": [
+        -227032.3287,
+        -182945.6501,
+        358.8
+      ],
+      "yaw": -134.157558,
+      "pitch": 8.286376,
+      "level": 2.568
+    },
+    {
+      "code": "C2",
+      "name": "42 Abu Dhabi · sliding doors",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2273.650652,
+        1833.594415,
+        4.218
+      ],
+      "target": [
+        -2278.531005,
+        1837.871732,
+        4.482
+      ],
+      "lens": 20.284,
+      "position": [
+        -227365.0652,
+        -183359.4415,
+        358.8
+      ],
+      "yaw": -138.76751,
+      "pitch": 2.329579,
+      "level": 2.568
+    },
+    {
+      "code": "C3",
+      "name": "42 Abu Dhabi · reception",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2277.605129,
+        1837.66151,
+        4.218
+      ],
+      "target": [
+        -2284.559808,
+        1843.863708,
+        5.115
+      ],
+      "lens": 20.042,
+      "position": [
+        -227760.5129,
+        -183766.151,
+        358.8
+      ],
+      "yaw": -138.273349,
+      "pitch": 5.498346,
+      "level": 2.568
+    },
+    {
+      "code": "C4",
+      "name": "42 Abu Dhabi · computer cluster",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2286.861895,
+        1845.301095,
+        4.218
+      ],
+      "target": [
+        -2299.948723,
+        1859.212699,
+        4.379
+      ],
+      "lens": 20.318,
+      "position": [
+        -228686.1895,
+        -184530.1095,
+        358.8
+      ],
+      "yaw": -133.250215,
+      "pitch": 0.482961,
+      "level": 2.568
+    },
+    {
+      "code": "C5",
+      "name": "42 Abu Dhabi · workstation",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2292.767863,
+        1846.005481,
+        4.218
+      ],
+      "target": [
+        -2294.861816,
+        1846.709869,
+        3.769
+      ],
+      "lens": 21.58,
+      "position": [
+        -229276.7863,
+        -184600.5481,
+        358.8
+      ],
+      "yaw": -161.407505,
+      "pitch": -11.488104,
+      "level": 2.568
+    },
+    {
+      "code": "C6",
+      "name": "42 Abu Dhabi · café",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2300.321717,
+        1839.338254,
+        4.218
+      ],
+      "target": [
+        -2308.175566,
+        1833.89959,
+        4.301
+      ],
+      "lens": 19.716,
+      "position": [
+        -230032.1717,
+        -183933.8254,
+        358.8
+      ],
+      "yaw": 145.298019,
+      "pitch": 0.497788,
+      "level": 2.568
+    },
+    {
+      "code": "C7",
+      "name": "42 Abu Dhabi · lounge",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2293.242544,
+        1832.558511,
+        4.218
+      ],
+      "target": [
+        -2292.801407,
+        1825.5566,
+        4.14
+      ],
+      "lens": 19.121,
+      "position": [
+        -229324.2544,
+        -183255.8511,
+        358.8
+      ],
+      "yaw": 86.394994,
+      "pitch": -0.636975,
+      "level": 2.568
+    },
+    {
+      "code": "C8",
+      "name": "42 Abu Dhabi · meeting pods",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2277.972691,
+        1858.246342,
+        4.218
+      ],
+      "target": [
+        -2277.19615,
+        1868.484144,
+        4.251
+      ],
+      "lens": 19.352,
+      "position": [
+        -227797.2691,
+        -185824.6342,
+        358.8
+      ],
+      "yaw": -85.662397,
+      "pitch": 0.184155,
+      "level": 2.568
+    },
+    {
+      "code": "C9",
+      "name": "42 Abu Dhabi · auditorium",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2312.561899,
+        1878.109317,
+        4.218
+      ],
+      "target": [
+        -2309.958542,
+        1889.160544,
+        4.948
+      ],
+      "lens": 17.763,
+      "position": [
+        -231256.1899,
+        -187810.9317,
+        358.8
+      ],
+      "yaw": -76.744405,
+      "pitch": 3.67883,
+      "level": 2.568
+    },
+    {
+      "code": "CA",
+      "name": "42 Abu Dhabi · recreation",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2317.085611,
+        1853.332763,
+        4.218
+      ],
+      "target": [
+        -2316.24496,
+        1846.332077,
+        4.084
+      ],
+      "lens": 18.874,
+      "position": [
+        -231708.5611,
+        -185333.2763,
+        358.8
+      ],
+      "yaw": 83.152636,
+      "pitch": -1.088744,
+      "level": 2.568
+    },
+    {
+      "code": "CB",
+      "name": "42 Abu Dhabi · courtyard doors",
+      "area": "Mina Zayed",
+      "entrance": "CampusSide",
+      "place": "27",
+      "eye": [
+        -2321.664719,
+        1836.364016,
+        4.218
+      ],
+      "target": [
+        -2316.370646,
+        1840.750008,
+        4.71
+      ],
+      "lens": 19.686,
+      "position": [
+        -232166.4719,
+        -183636.4016,
+        358.8
+      ],
+      "yaw": -39.640803,
+      "pitch": 4.09338,
+      "level": 2.568
+    },
+    {
+      "code": "CC",
+      "name": "42 Abu Dhabi · side hall",
+      "area": "Mina Zayed",
+      "entrance": "CampusSide",
+      "place": "27",
+      "eye": [
+        -2315.464776,
+        1842.877457,
+        4.218
+      ],
+      "target": [
+        -2303.583281,
+        1849.978105,
+        4.889
+      ],
+      "lens": 21.619,
+      "position": [
+        -231546.4776,
+        -184287.7457,
+        358.8
+      ],
+      "yaw": -30.863488,
+      "pitch": 2.775363,
+      "level": 2.568
+    },
+    {
+      "code": "CP",
+      "name": "42 Abu Dhabi · print station",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2314.683641,
+        1868.088971,
+        4.218
+      ],
+      "target": [
+        -2317.343426,
+        1868.905761,
+        3.944
+      ],
+      "lens": 20.652,
+      "position": [
+        -231468.3641,
+        -186808.8971,
+        358.8
+      ],
+      "yaw": -162.928868,
+      "pitch": -5.624188,
+      "level": 2.568
+    },
+    {
+      "code": "CW",
+      "name": "42 Abu Dhabi · wash lobby",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2328.540325,
+        1855.183234,
+        4.218
+      ],
+      "target": [
+        -2331.328106,
+        1858.729292,
+        3.98
+      ],
+      "lens": 16.284,
+      "position": [
+        -232854.0325,
+        -185518.3234,
+        358.8
+      ],
+      "yaw": -128.173127,
+      "pitch": -3.020333,
+      "level": 2.568
+    },
+    {
+      "code": "CQ",
+      "name": "42 Abu Dhabi · prayer room",
+      "area": "Mina Zayed",
+      "entrance": "Campus",
+      "place": "27",
+      "eye": [
+        -2327.353174,
+        1865.045388,
+        4.218
+      ],
+      "target": [
+        -2332.19371,
+        1864.798685,
+        4.054
+      ],
+      "lens": 18.716,
+      "position": [
+        -232735.3174,
+        -186504.5388,
+        358.8
+      ],
+      "yaw": 177.082377,
+      "pitch": -1.937956,
+      "level": 2.568
+    },
+    {
+      "code": "F1",
+      "name": "Fish Market · west doors",
+      "area": "Mina Zayed",
+      "entrance": "FishWest",
+      "place": "29",
+      "eye": [
+        -1394.678824,
+        1271.417086,
+        4.218
+      ],
+      "target": [
+        -1399.932332,
+        1276.203645,
+        4.844
+      ],
+      "lens": 19.127,
+      "position": [
+        -139467.8824,
+        -127141.7086,
+        358.8
+      ],
+      "yaw": -137.662828,
+      "pitch": 5.033694,
+      "level": 2.568
+    },
+    {
+      "code": "F2",
+      "name": "Fish Market · east doors",
+      "area": "Mina Zayed",
+      "entrance": "FishEast",
+      "place": "29",
+      "eye": [
+        -1390.546004,
+        1275.72822,
+        4.218
+      ],
+      "target": [
+        -1395.241781,
+        1280.609859,
+        4.762
+      ],
+      "lens": 19.313,
+      "position": [
+        -139054.6004,
+        -127572.822,
+        358.8
+      ],
+      "yaw": -133.888234,
+      "pitch": 4.591719,
+      "level": 2.568
+    },
+    {
+      "code": "F3",
+      "name": "Fish Market · fresh catch",
+      "area": "Mina Zayed",
+      "entrance": "FishWest",
+      "place": "29",
+      "eye": [
+        -1403.198439,
+        1280.379417,
+        4.218
+      ],
+      "target": [
+        -1406.404606,
+        1294.163484,
+        4.803
+      ],
+      "lens": 20.104,
+      "position": [
+        -140319.8439,
+        -128037.9417,
+        358.8
+      ],
+      "yaw": -103.09414,
+      "pitch": 2.367078,
+      "level": 2.568
+    },
+    {
+      "code": "F4",
+      "name": "Fish Market · the stalls",
+      "area": "Mina Zayed",
+      "entrance": "FishEast",
+      "place": "29",
+      "eye": [
+        -1407.433974,
+        1292.923426,
+        4.218
+      ],
+      "target": [
+        -1416.776311,
+        1290.272102,
+        4.206
+      ],
+      "lens": 20.251,
+      "position": [
+        -140743.3974,
+        -129292.3426,
+        358.8
+      ],
+      "yaw": 164.156232,
+      "pitch": -0.070799,
+      "level": 2.568
+    },
+    {
+      "code": "A1",
+      "name": "421 Arts Campus · forecourt",
+      "area": "Mina Zayed",
+      "entrance": "Arts",
+      "place": "30",
+      "eye": [
+        -2036.373965,
+        1621.641282,
+        4.218
+      ],
+      "target": [
+        -2030.239056,
+        1614.968465,
+        4.758
+      ],
+      "lens": 20.707,
+      "position": [
+        -203637.3965,
+        -162164.1282,
+        358.8
+      ],
+      "yaw": 47.404935,
+      "pitch": 3.409288,
+      "level": 2.568
+    },
+    {
+      "code": "A2",
+      "name": "421 Arts Campus · exhibition",
+      "area": "Mina Zayed",
+      "entrance": "Arts",
+      "place": "30",
+      "eye": [
+        -2022.809475,
+        1605.758957,
+        4.218
+      ],
+      "target": [
+        -2013.217854,
+        1604.285262,
+        4.5
+      ],
+      "lens": 22.191,
+      "position": [
+        -202280.9475,
+        -160575.8957,
+        358.8
+      ],
+      "yaw": 8.734847,
+      "pitch": 1.664528,
+      "level": 2.568
+    },
+    {
+      "code": "T1",
+      "name": "Cruise Terminal · arrivals",
+      "area": "Mina Zayed",
+      "entrance": "Passenger",
+      "place": "31",
+      "eye": [
+        -1102.581145,
+        3001.327241,
+        4.218
+      ],
+      "target": [
+        -1094.602372,
+        3006.745432,
+        5.261
+      ],
+      "lens": 20.767,
+      "position": [
+        -110258.1145,
+        -300132.7241,
+        358.8
+      ],
+      "yaw": -34.179476,
+      "pitch": 6.172197,
+      "level": 2.568
+    },
+    {
+      "code": "T2",
+      "name": "Cruise Terminal · pier lounge",
+      "area": "Mina Zayed",
+      "entrance": "Passenger",
+      "place": "31",
+      "eye": [
+        -1089.00702,
+        3013.028627,
+        4.218
+      ],
+      "target": [
+        -1076.452857,
+        3031.107824,
+        7.416
+      ],
+      "lens": 20.989,
+      "position": [
+        -108900.702,
+        -301302.8627,
+        358.8
+      ],
+      "yaw": -55.223954,
+      "pitch": 8.266882,
+      "level": 2.568
+    },
+    {
+      "code": "T3",
+      "name": "Cruise Terminal · passenger hall",
+      "area": "Mina Zayed",
+      "entrance": "Passenger",
+      "place": "31",
+      "eye": [
+        -1073.597213,
+        3032.693474,
+        4.218
+      ],
+      "target": [
+        -1062.713041,
+        3041.169155,
+        5.101
+      ],
+      "lens": 23.871,
+      "position": [
+        -107359.7213,
+        -303269.3474,
+        358.8
+      ],
+      "yaw": -37.908469,
+      "pitch": 3.662428,
+      "level": 2.568
+    }
+  ]
+}

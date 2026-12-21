@@ -1,0 +1,61 @@
+{
+  "bones": 56,
+  "materials": [
+    "Face",
+    "Skin",
+    "Eyes",
+    "Hair",
+    "Blouse",
+    "Denim",
+    "Details",
+    "Clogs"
+  ],
+  "fps": 30,
+  "clips": {
+    "Idle": 121,
+    "Walk": 31,
+    "Run": 21,
+    "Wave": 85,
+    "Passenger": 121
+  },
+  "triangles": [
+    127820,
+    46015,
+    16615
+  ],
+  "sha256": {
+    "Animation/A_NR_Idle.fbx": "0e6696f2cbcecb6cb23bce75a6e5e178d23becf2e84e9c7ffe47a44901d79a3e",
+    "Animation/A_NR_Passenger.fbx": "4b19ed89144546c87e04af07754799f33d7b57dfc62a9a3d1325a3736d9a54da",
+    "Animation/A_NR_Run.fbx": "a5e39e50a6674babea92814970c4ed8cc18b183d21f67dab28a5d64e493d8d88",
+    "Animation/A_NR_Walk.fbx": "d4b32853a784399afb4105d21f35dc902772264c6e50de70ef38786b65deb0b9",
+    "Animation/A_NR_Wave.fbx": "bfb6a50bfa62fec2e6b2f29e274a2b3618d4467a54e4df1d61498d546e8b2013",
+    "Mesh/SK_Nora.fbx": "99d654513f1613436904f1d05b6616a5fe42647287ae19c73db354894b452759",
+    "Mesh/SK_Nora_LOD1.fbx": "141e10ce2de9702e2fc95c1d9cf408082a756ec1b549e0a78fed0d0b30e72372",
+    "Mesh/SK_Nora_LOD2.fbx": "4d3ae58fd07d4e2b2cad73bfb51be6271d8ed8d2b0ea553a218e1f05f9317055",
+    "SM_NoraSeat.fbx": "a8c368ff7f9a596a921d1e74478b0589af4bf6b238bad85e13d027f7af831bfa",
+    "Textures/NR_Blouse_BaseColor.png": "dc1a4bcda6f045971406fa73018b8b627f4d2afa2c48e63b6aef6d4088943ac3",
+    "Textures/NR_Blouse_Normal_DX.png": "8b6d73fb5b241c7a5a6583c66887468e22b206db755af9e9d667a9ac25c3e197",
+    "Textures/NR_Blouse_ORM.png": "11d02aef83b604f112cd0f9707a2dbbcf2b114e3ec32e273e523456fcad43dfa",
+    "Textures/NR_Clogs_BaseColor.png": "a6aa9a5cce268507895937f3c062095cdb36768b80e313405a536b48eccf0dac",
+    "Textures/NR_Clogs_Normal_DX.png": "893382fba88171eeb2ff6abbb6fcf7cc1aa7e14d3d3df907eff6db13800cc2b9",
+    "Textures/NR_Clogs_ORM.png": "52680e5d02dc806f7cf8914e0d54627588a606686d85253badcf2ae65ba70849",
+    "Textures/NR_Denim_BaseColor.png": "f616142aa1ef68c8c1c805c86abcbd2347fb36d34a154e138be0a8eecb89e109",
+    "Textures/NR_Denim_Normal_DX.png": "5f42f4c7e12a2770d5e3505a5fb7b5f7758461e7e04ba596a274f54394399790",
+    "Textures/NR_Denim_ORM.png": "e8371922ecbda5cd42ce2bbfa5b181b827942e7197b5a3302cf2be933fc58d85",
+    "Textures/NR_Details_BaseColor.png": "a6aa9a5cce268507895937f3c062095cdb36768b80e313405a536b48eccf0dac",
+    "Textures/NR_Details_Normal_DX.png": "893382fba88171eeb2ff6abbb6fcf7cc1aa7e14d3d3df907eff6db13800cc2b9",
+    "Textures/NR_Details_ORM.png": "52680e5d02dc806f7cf8914e0d54627588a606686d85253badcf2ae65ba70849",
+    "Textures/NR_Eyes_BaseColor.png": "ec5aaba67ad27aea2e456f6c491e6273599590b8d99ac2d00b32d86c96cb9963",
+    "Textures/NR_Eyes_Normal_DX.png": "10b04a78c70f5f61332f40ce2843173854e66f06cb5e9db08f21712f314d3285",
+    "Textures/NR_Eyes_ORM.png": "6904ab0533c7e3ab3c0cb115bad135de9ec6f84be5ac57010c28ec9c9368d524",
+    "Textures/NR_Face_BaseColor.png": "c86c974d7bd4e6fe6b24c055141d3715bbc561df881d9a79f635f19ab1f43b0e",
+    "Textures/NR_Face_Normal_DX.png": "64c5e966232c4185bf517a6bc34032d757868860b29109874cf21c1fee384d78",
+    "Textures/NR_Face_ORM.png": "ef16d7bba6bdafed13a9839eb5ad057659981227293f10a7035c3a72413a0f8c",
+    "Textures/NR_Hair_BaseColor.png": "fbe6e457f474579b1627770a1194c691cc70d49546b25e9f18bf9e50de174fca",
+    "Textures/NR_Hair_Normal_DX.png": "2a665331a43f02b0af121ab657272a18ee380a7ed8f29c22584b78373d6c4683",
+    "Textures/NR_Hair_ORM.png": "48d521d7ddc83fb27db0bc9beb71d3fbdec3edf91cec479ed66ccc7f1bd087af",
+    "Textures/NR_Skin_BaseColor.png": "b7e80d44b0ac5b86615b9dc6d77b4f12aa87aa5bded3d8ab4993a350e1933d79",
+    "Textures/NR_Skin_Normal_DX.png": "3cc89eb98e1ee6a7478b38db309704ac73113885a344bf0ffe7661400f6359a2",
+    "Textures/NR_Skin_ORM.png": "024a8fc062134a613d55f13b6df9e84c284926837f8dfe31323f2b293064c354"
+  }
+}

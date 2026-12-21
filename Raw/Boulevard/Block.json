@@ -1,0 +1,608 @@
+{
+  "meshes": {
+    "SM_MB_Deck_0": {
+      "pivot": [
+        136.0,
+        49.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -17.199996948242188,
+          -20.0,
+          0.005999565124511719
+        ],
+        [
+          26.160003662109375,
+          20.0,
+          0.1639995574951172
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Asphalt",
+        "Repairs",
+        "Paving",
+        "Marking"
+      ],
+      "triangles": 32968
+    },
+    "SM_MB_Arcade_0": {
+      "pivot": [
+        136.0,
+        49.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -10.629997253417969,
+          -16.18600082397461,
+          0.14550018310546875
+        ],
+        [
+          26.850006103515625,
+          25.116317749023438,
+          10.013242721557617
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs",
+        "Glazing",
+        "Fronds",
+        "Banners"
+      ],
+      "triangles": 11920
+    },
+    "SM_MB_Garden_0": {
+      "pivot": [
+        136.0,
+        49.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -14.748802185058594,
+          -19.52740478515625,
+          0.20300006866455078
+        ],
+        [
+          16.576004028320312,
+          19.797645568847656,
+          1.5270071029663086
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Leaves"
+      ],
+      "triangles": 33616
+    },
+    "SM_MB_Detail_0": {
+      "pivot": [
+        136.0,
+        49.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -13.472999572753906,
+          -17.449525833129883,
+          0.006999969482421875
+        ],
+        [
+          26.286468505859375,
+          23.685440063476562,
+          5.229999542236328
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Walnut",
+        "Signs"
+      ],
+      "triangles": 15320
+    },
+    "SM_MB_Deck_1": {
+      "pivot": [
+        136.0,
+        89.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -17.199996948242188,
+          -20.0,
+          0.005999565124511719
+        ],
+        [
+          26.160003662109375,
+          20.0,
+          0.1639995574951172
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Asphalt",
+        "Paving",
+        "Marking"
+      ],
+      "triangles": 32964
+    },
+    "SM_MB_Arcade_1": {
+      "pivot": [
+        136.0,
+        89.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -16.265777587890625,
+          -21.03569793701172,
+          0.14550018310546875
+        ],
+        [
+          26.850006103515625,
+          16.093063354492188,
+          9.545330047607422
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs",
+        "Glazing",
+        "Fronds",
+        "Banners"
+      ],
+      "triangles": 22986
+    },
+    "SM_MB_Garden_1": {
+      "pivot": [
+        136.0,
+        89.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -14.695999145507812,
+          -21.75445556640625,
+          0.20300006866455078
+        ],
+        [
+          16.597763061523438,
+          20.108306884765625,
+          1.539738655090332
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Leaves"
+      ],
+      "triangles": 42776
+    },
+    "SM_MB_Detail_1": {
+      "pivot": [
+        136.0,
+        89.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -9.550003051757812,
+          -17.73908233642578,
+          0.006999969482421875
+        ],
+        [
+          26.284881591796875,
+          17.099998474121094,
+          5.229999542236328
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Walnut",
+        "Signs"
+      ],
+      "triangles": 12288
+    },
+    "SM_MB_Deck_2": {
+      "pivot": [
+        136.0,
+        129.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -20.5,
+          -20.0,
+          0.005999565124511719
+        ],
+        [
+          26.160003662109375,
+          20.516098022460938,
+          0.1639995574951172
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Asphalt",
+        "Repairs",
+        "Paving",
+        "Marking"
+      ],
+      "triangles": 35452
+    },
+    "SM_MB_Arcade_2": {
+      "pivot": [
+        136.0,
+        129.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -20.31999969482422,
+          -23.906936645507812,
+          0.14550018310546875
+        ],
+        [
+          26.850006103515625,
+          26.229995727539062,
+          13.579500198364258
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs",
+        "Glazing",
+        "Fronds",
+        "Banners"
+      ],
+      "triangles": 33736
+    },
+    "SM_MB_Garden_2": {
+      "pivot": [
+        136.0,
+        129.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -14.695999145507812,
+          -20.12822723388672,
+          0.20300006866455078
+        ],
+        [
+          16.576004028320312,
+          20.131622314453125,
+          1.519209861755371
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Leaves"
+      ],
+      "triangles": 42196
+    },
+    "SM_MB_Detail_2": {
+      "pivot": [
+        136.0,
+        129.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -9.550003051757812,
+          -22.13715362548828,
+          0.006999969482421875
+        ],
+        [
+          26.158401489257812,
+          15.625595092773438,
+          5.229999542236328
+        ]
+      ],
+      "slots": [
+        "Solid"
+      ],
+      "triangles": 11866
+    },
+    "SM_MB_Deck_3": {
+      "pivot": [
+        136.0,
+        169.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -20.5,
+          -20.0,
+          0.005999565124511719
+        ],
+        [
+          26.160003662109375,
+          20.0,
+          0.1639995574951172
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Asphalt",
+        "Repairs",
+        "Paving",
+        "Marking"
+      ],
+      "triangles": 35444
+    },
+    "SM_MB_Arcade_3": {
+      "pivot": [
+        136.0,
+        169.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -18.87750244140625,
+          -22.6046142578125,
+          0.14550018310546875
+        ],
+        [
+          26.850006103515625,
+          18.99200439453125,
+          13.579500198364258
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs",
+        "Glazing",
+        "Fronds",
+        "Banners"
+      ],
+      "triangles": 17972
+    },
+    "SM_MB_Garden_3": {
+      "pivot": [
+        136.0,
+        169.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -14.695999145507812,
+          -19.946304321289062,
+          0.20300006866455078
+        ],
+        [
+          16.576004028320312,
+          20.28558349609375,
+          1.544973373413086
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Leaves"
+      ],
+      "triangles": 33712
+    },
+    "SM_MB_Detail_3": {
+      "pivot": [
+        136.0,
+        169.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -13.657501220703125,
+          -20.927200317382812,
+          0.006999969482421875
+        ],
+        [
+          26.2625732421875,
+          16.979904174804688,
+          5.229999542236328
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs"
+      ],
+      "triangles": 21148
+    },
+    "SM_MB_Deck_4": {
+      "pivot": [
+        136.0,
+        209.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -20.5,
+          -20.471725463867188,
+          0.005999565124511719
+        ],
+        [
+          26.160003662109375,
+          20.0,
+          0.1639995574951172
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Asphalt",
+        "Repairs",
+        "Paving",
+        "Marking"
+      ],
+      "triangles": 35448
+    },
+    "SM_MB_Arcade_4": {
+      "pivot": [
+        136.0,
+        209.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -18.87750244140625,
+          -21.30230712890625,
+          0.1400003433227539
+        ],
+        [
+          26.850006103515625,
+          20.000015258789062,
+          13.579500198364258
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs",
+        "Glazing",
+        "Fronds",
+        "Banners"
+      ],
+      "triangles": 28968
+    },
+    "SM_MB_Garden_4": {
+      "pivot": [
+        136.0,
+        209.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -14.695999145507812,
+          -19.874282836914062,
+          0.20300006866455078
+        ],
+        [
+          16.576004028320312,
+          19.990005493164062,
+          1.5544805526733398
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Leaves"
+      ],
+      "triangles": 48808
+    },
+    "SM_MB_Detail_4": {
+      "pivot": [
+        136.0,
+        209.0,
+        10.0
+      ],
+      "bounds": [
+        [
+          -13.472999572753906,
+          -19.871429443359375,
+          0.006999969482421875
+        ],
+        [
+          26.22271728515625,
+          19.225692749023438,
+          5.229999542236328
+        ]
+      ],
+      "slots": [
+        "Solid",
+        "Stone",
+        "Walnut",
+        "Signs"
+      ],
+      "triangles": 15270
+    }
+  },
+  "materials": [
+    "Solid",
+    "Asphalt",
+    "Repairs",
+    "Paving",
+    "Stone",
+    "Walnut",
+    "Signs",
+    "Glazing",
+    "Leaves",
+    "Marking",
+    "Fronds",
+    "Banners"
+  ],
+  "maps": {
+    "Asphalt": [
+      "clean_asphalt_diff_2k.jpg",
+      "clean_asphalt_nor_dx_2k.jpg",
+      "clean_asphalt_arm_2k.jpg"
+    ],
+    "Repairs": [
+      "asphalt_02_diff_2k.jpg",
+      "asphalt_02_nor_dx_2k.jpg",
+      "asphalt_02_arm_2k.jpg"
+    ],
+    "Paving": [
+      "concrete_pavement_diff_2k.jpg",
+      "concrete_pavement_nor_dx_2k.jpg",
+      "concrete_pavement_arm_2k.jpg"
+    ],
+    "Stone": [
+      "marble_01_diff_1k.jpg",
+      "marble_01_nor_dx_1k.jpg",
+      "marble_01_arm_1k.jpg"
+    ],
+    "Walnut": [
+      "black_walnut_veneer_02_diff_1k.jpg",
+      "black_walnut_veneer_02_nor_dx_1k.jpg",
+      "black_walnut_veneer_02_arm_1k.jpg"
+    ],
+    "Signs": [
+      "T_MB_Signs.png"
+    ],
+    "Leaves": [
+      "shrub_01_diff_1k.jpg",
+      "shrub_01_alpha_1k.jpg"
+    ]
+  },
+  "textures": [
+    "clean_asphalt_diff_2k.jpg",
+    "clean_asphalt_nor_dx_2k.jpg",
+    "clean_asphalt_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_nor_dx_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "concrete_pavement_diff_2k.jpg",
+    "concrete_pavement_nor_dx_2k.jpg",
+    "concrete_pavement_arm_2k.jpg",
+    "marble_01_diff_1k.jpg",
+    "marble_01_nor_dx_1k.jpg",
+    "marble_01_arm_1k.jpg",
+    "black_walnut_veneer_02_diff_1k.jpg",
+    "black_walnut_veneer_02_nor_dx_1k.jpg",
+    "black_walnut_veneer_02_arm_1k.jpg",
+    "T_MB_Signs.png",
+    "shrub_01_diff_1k.jpg",
+    "shrub_01_alpha_1k.jpg",
+    "T_MB_Day.png",
+    "T_MB_Night.png"
+  ],
+  "vehicle_materials": [
+    "Fleet",
+    "Collection",
+    "Windows"
+  ]
+}

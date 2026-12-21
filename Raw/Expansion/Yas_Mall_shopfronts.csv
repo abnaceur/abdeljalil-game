@@ -1,0 +1,60 @@
+﻿osm_node,name,kind,level,osm_x_m,osm_y_m,frontage_x_m,frontage_y_m,offset_m,status,directory
+3218633083,Texas Roadhouse,restaurant,0,22303.41,814.81,22305.38,812.93,2.72,placed,https://www.yasmall.ae/en/dine/texas-roadhouse/
+3841328079,Borders,books,0,22237.89,1212.58,22243.96,1212.75,6.07,placed,https://www.yasmall.ae/en/shops/borders/
+3965796406,Rivoli,jewelry,0,22283.29,1046.03,22278.86,1053.21,8.44,placed,https://www.yasmall.ae/en/shops/rivoli/
+3965797911,Mango,clothes,0,22291.33,1076.83,22289.68,1081.23,4.7,placed,https://www.yasmall.ae/en/shops/mango/
+4077669508,Stradivarius,clothes,0,22420.35,1142.83,22424.95,1139.87,5.47,placed,https://www.yasmall.ae/en/shops/stradivarius/
+4077671195,Gant,clothes,0,22465.93,1135.87,22463.43,1142.46,7.05,placed,https://www.yasmall.ae/en/shops/gant/
+4077671836,Sacoor Brothers,clothes,0,22405.86,1098.35,22403.93,1105.8,7.7,placed,https://www.yasmall.ae/en/shops/sacoor-brothers/
+4077672188,Al Jaber Optical,optician,0,22473.54,1144.15,22472.64,1148.14,4.09,placed,https://www.yasmall.ae/en/shops/al-jaber-opticals/
+4077674181,Women's Secret,clothes,0,22482.35,1149.77,22481.85,1153.82,4.07,placed,https://www.yasmall.ae/en/shops/women-secret/
+4077678637,The Body Shop,cosmetics,0,22474.13,1170.49,22472.95,1169.43,1.59,placed,https://www.yasmall.ae/en/shops/the-body-shop/
+4077694308,Abdul Samad Al Qurashi,clothes,0,22496.1,1158.54,22490.99,1159.07,5.13,placed,https://www.yasmall.ae/en/shops/abdul-samad-al-qurashi/
+4077698943,P.F.Changs,restaurant,0,22362.89,1014.12,22373.75,1018.62,11.76,placed,https://www.yasmall.ae/en/dine/pf-changs/
+4077699337,Zara,clothes,0,22330.4,992.52,22336.74,993.06,6.36,placed,https://www.yasmall.ae/en/shops/zara/
+4077706175,Pandora,jewelry,0,22265.74,1237.09,22253.21,1231.34,13.79,placed,https://www.yasmall.ae/en/pandora/
+4077706177,Marks & Spencer,clothes,0,22327.53,1224.53,22339.24,1225.71,11.76,placed,https://www.yasmall.ae/en/shops/marks-spencer/
+4077706626,Sephora,cosmetics,0,22318.33,1186.13,22321.89,1180.01,7.08,placed,https://www.yasmall.ae/en/shops/sephora/
+4077706628,Swarovski,jewelry,0,22329.3,1195.62,22330.9,1185.8,9.96,placed,https://www.yasmall.ae/en/shops/swarovski/
+4077708097,Molton Brown,cosmetics,0,22353.6,1201.35,22348.94,1197.37,6.13,placed,https://www.yasmall.ae/en/shops/molton-brown/
+5042135716,Lacoste,clothes,0,22274.3,1066.2,22288.19,1058.43,15.91,placed,https://www.yasmall.ae/en/shops/lacoste/
+5042144133,Michael Kors,clothes,0,22240.77,1055.59,22241.25,1054.62,1.08,placed,https://www.yasmall.ae/en/shops/michael-kors/
+5042144812,Damas Jewellery,yes,0,22286.95,1047.74,22289.13,1038.36,9.63,placed,https://www.yasmall.ae/en/shops/damas-jewelry/
+5042166141,Mont Blanc,fashion_accessories,0,22202.56,1031.66,22211.85,1015.67,18.49,placed,https://www.yasmall.ae/en/shops/mont-blanc/
+5042166362,Omega,yes,0,22219.51,1069.12,22231.82,1078.57,15.52,placed,https://www.yasmall.ae/en/shops/omega/
+5042166364,Tommy Hilfiger,clothes,0,22226.96,1105.05,22228.25,1095.83,9.31,placed,https://www.yasmall.ae/en/shops/tommy-hilfiger/
+5042183915,Diesel,clothes,0,22251.68,1186.47,22261.09,1186.87,9.42,placed,https://www.yasmall.ae/en/shops/diesel/
+5042188461,Atelier Perfumery,perfumery,0,22184.77,1085.89,22195.17,1105.33,22.05,placed,https://www.yasmall.ae/en/shops/atelier-perfumery/
+5042213012,Bershka,clothes,0,22491.99,1097.28,,,,point only,https://www.yasmall.ae/en/shops/bershka/
+5042213888,Claire's,fashion_accessories,0,22453.65,1066.16,22454.71,1070.87,4.83,placed,https://www.yasmall.ae/en/shops/claire-s/
+5042733298,Victoria's Secret,clothes,0,22421.54,994.42,22416.33,990.77,6.36,placed,https://www.yasmall.ae/en/shops/victoria-s-secret/
+5042741057,Zara Home,interior_decoration,0,22347.2,997.76,22346.18,1004.66,6.97,placed,https://www.yasmall.ae/en/shops/zara-home/
+5068404834,Footlocker,shoes,0,22318.96,913.45,22317.55,907.49,6.12,placed,https://www.yasmall.ae/en/shops/foot-locker/
+5068404835,Adidas,sports,0,22317.15,904.37,22315.41,897.44,7.14,placed,https://www.yasmall.ae/en/shops/adidas/
+5068406919,Oakley,yes,0,22320.67,922.04,22321.02,919.12,2.94,placed,https://www.yasmall.ae/en/shops/oakley/
+5068440155,La Senza,clothes,0,22390.08,974.79,22399.01,979.84,10.27,placed,https://www.yasmall.ae/en/shops/la-senza/
+5068459273,Etisalat,mobile_phone,0,22431.62,925.0,22436.97,926.17,5.48,placed,https://www.yasmall.ae/en/shops/etisalat-and/
+5068464828,Du,mobile_phone,0,22453.47,940.17,22451.94,936.11,4.33,placed,https://www.yasmall.ae/en/shops/du/
+5072789401,Collection of Style (COS),clothes,0,22449.03,1017.43,22433.02,1019.82,16.18,placed,https://www.yasmall.ae/en/shops/collection-of-style/
+5072791011,Bath & Body Works,cosmetics,0,22435.87,1056.55,22424.52,1052.6,12.01,placed,https://www.yasmall.ae/en/shops/bath-body-works/
+3621484556,The Cheesecake Factory,restaurant,1,22374.54,1195.22,22380.54,1201.72,8.85,placed,https://www.yasmall.ae/en/dine/the-cheesecake-factory/
+3841085834,Apple Store,electronics,1,22320.95,1052.5,22316.47,1041.01,12.34,placed,https://www.yasmall.ae/en/shops/apple-store/
+3842546742,Shake Shack,fast_food,1,22284.28,1211.06,22270.38,1205.4,15.01,placed,https://www.yasmall.ae/en/dine/shake-shack/
+3965895343,Puma,clothes,1,22279.03,877.73,22290.14,879.63,11.27,placed,https://www.yasmall.ae/en/shops/puma/
+3965903024,Nike,clothes,1,22327.73,907.75,22317.55,907.49,10.18,placed,https://www.yasmall.ae/en/shops/nike/
+4054576521,Virgin Megastore,electronics,1,22247.67,1179.33,22261.09,1186.87,15.39,placed,https://www.yasmall.ae/en/shops/virgin-megastore/
+4082973491,Burger King,fast_food,1,22295.45,1228.11,,,,point only,https://www.yasmall.ae/en/dine/burger-king/
+4082973493,Doner Kebab,fast_food,1,22320.06,1243.89,,,,point only,https://www.yasmall.ae/en/dine/doner-kebab/
+4082981281,McDonalds,fast_food,1,22325.97,1256.23,,,,point only,https://www.yasmall.ae/en/dine/mcdonalds/
+5042126671,Asha's,restaurant,1,22307.03,1095.01,22307.24,1102.2,7.19,placed,https://www.yasmall.ae/en/dine/asha-s/
+5042139060,Make Up Forever,yes,1,22316.89,1058.71,22307.62,1048.72,13.63,placed,https://www.yasmall.ae/en/shops/make-up-forever/
+5042307038,LEGO,toys,1,22279.68,1150.85,22276.44,1150.83,3.24,placed,https://www.yasmall.ae/en/shops/lego/
+5042705857,PappaRoti,cafe,1,22422.22,1002.79,22413.07,1007.41,10.24,placed,https://www.yasmall.ae/en/dine/pappa-roti/
+5042731228,Home Centre,houseware,1,22407.13,995.86,22409.24,998.6,3.46,placed,https://www.yasmall.ae/en/shops/home-centre/
+5042743313,Mothercare,baby_goods,1,22334.87,943.1,22327.44,949.29,9.67,placed,https://www.yasmall.ae/en/shops/mothercare/
+5059806857,Jacadi,clothes,1,22293.05,938.88,22300.61,933.61,9.22,placed,https://www.yasmall.ae/en/shops/jacadi/
+5068246391,Petit Bateau,clothes,1,22278.24,1002.1,22278.28,999.79,2.31,placed,https://www.yasmall.ae/en/shops/petit-bateau/
+5068247518,Nayomi,clothes,1,22267.06,967.93,,,,point only,https://www.yasmall.ae/en/shops/nayomi/
+5072786188,Muji,clothes,1,22441.66,1058.17,22451.07,1051.37,11.61,placed,https://www.yasmall.ae/en/shops/muji/
+5072786501,Centrepoint,clothes,1,22483.01,1066.32,22483.9,1072.07,5.82,placed,https://www.yasmall.ae/en/shops/centrepoint/
+5072822241,The Face Shop,yes,1,22496.55,1152.22,22490.99,1159.07,8.82,placed,https://www.yasmall.ae/en/shops/the-face-shop/

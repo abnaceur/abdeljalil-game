@@ -1,0 +1,305 @@
+{
+  "name": "Abdeljalil",
+  "height_cm": 196.6296,
+  "fps": 30,
+  "in_place": true,
+  "reference_pose": "A",
+  "fbx_up": "Z",
+  "fbx_character_front": "+X",
+  "root": "root",
+  "lods": [
+    {
+      "file": "Mesh/SK_Abdeljalil.fbx",
+      "triangles": 84996,
+      "vertices": 42756
+    },
+    {
+      "file": "Mesh/SK_Abdeljalil_LOD1.fbx",
+      "triangles": 42100,
+      "vertices": 21292
+    },
+    {
+      "file": "Mesh/SK_Abdeljalil_LOD2.fbx",
+      "triangles": 16376,
+      "vertices": 8338
+    }
+  ],
+  "clips": {
+    "Idle": {
+      "file": "Animation/A_Abdeljalil_Idle.fbx",
+      "frames": 121,
+      "duration_s": 4.0,
+      "loop": true,
+      "speed_cm_s": 0,
+      "foot_contacts_zero_based": {}
+    },
+    "Walk_F": {
+      "file": "Animation/A_Abdeljalil_Walk_F.fbx",
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 85,
+      "foot_contacts_zero_based": {
+        "LeftFoot": 0,
+        "RightFoot": 15
+      }
+    },
+    "Run_F": {
+      "file": "Animation/A_Abdeljalil_Run_F.fbx",
+      "frames": 21,
+      "duration_s": 0.666667,
+      "loop": true,
+      "speed_cm_s": 195,
+      "foot_contacts_zero_based": {
+        "LeftFoot": 0,
+        "RightFoot": 10
+      }
+    },
+    "Walk_B": {
+      "file": "Animation/A_Abdeljalil_Walk_B.fbx",
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 68,
+      "foot_contacts_zero_based": {
+        "LeftFoot": 29,
+        "RightFoot": 14
+      }
+    },
+    "Strafe_L": {
+      "file": "Animation/A_Abdeljalil_Strafe_L.fbx",
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 42,
+      "foot_contacts_zero_based": {
+        "LeftFoot": 0,
+        "RightFoot": 15
+      }
+    },
+    "Strafe_R": {
+      "file": "Animation/A_Abdeljalil_Strafe_R.fbx",
+      "frames": 31,
+      "duration_s": 1.0,
+      "loop": true,
+      "speed_cm_s": 42,
+      "foot_contacts_zero_based": {
+        "LeftFoot": 15,
+        "RightFoot": 0
+      }
+    },
+    "Jump_Start": {
+      "file": "Animation/A_Abdeljalil_Jump_Start.fbx",
+      "frames": 14,
+      "duration_s": 0.433333,
+      "loop": false,
+      "speed_cm_s": 0,
+      "foot_contacts_zero_based": {}
+    },
+    "Jump_Loop": {
+      "file": "Animation/A_Abdeljalil_Jump_Loop.fbx",
+      "frames": 25,
+      "duration_s": 0.8,
+      "loop": true,
+      "speed_cm_s": 0,
+      "foot_contacts_zero_based": {}
+    },
+    "Jump_Land": {
+      "file": "Animation/A_Abdeljalil_Jump_Land.fbx",
+      "frames": 17,
+      "duration_s": 0.533333,
+      "loop": false,
+      "speed_cm_s": 0,
+      "foot_contacts_zero_based": {}
+    },
+    "Wave": {
+      "file": "Animation/A_Abdeljalil_Wave.fbx",
+      "frames": 85,
+      "duration_s": 2.8,
+      "loop": false,
+      "speed_cm_s": 0,
+      "foot_contacts_zero_based": {}
+    }
+  },
+  "textures": {
+    "BC": "Textures/T_Abdeljalil_BC.png",
+    "N": "Textures/T_Abdeljalil_N.png",
+    "ORM": "Textures/T_Abdeljalil_ORM.png"
+  },
+  "material": "M_Abdeljalil",
+  "morph_targets": [
+    "browDownLeft",
+    "browDownRight",
+    "browUpLeft",
+    "browUpRight",
+    "eyeBlinkLeft",
+    "eyeBlinkRight",
+    "eyeLookDown",
+    "eyeLookLeft",
+    "eyeLookRight",
+    "eyeLookUp",
+    "jawOpen",
+    "mouthClose",
+    "mouthFunnel",
+    "mouthSmile"
+  ],
+  "parent_bones": {
+    "root": null,
+    "pelvis": "root",
+    "spine_01": "pelvis",
+    "spine_02": "spine_01",
+    "spine_03": "spine_02",
+    "spine_04": "spine_03",
+    "spine_05": "spine_04",
+    "neck_01": "spine_05",
+    "neck_02": "neck_01",
+    "head": "neck_02",
+    "clavicle_l": "spine_05",
+    "upperarm_l": "clavicle_l",
+    "lowerarm_l": "upperarm_l",
+    "hand_l": "lowerarm_l",
+    "index_01_l": "hand_l",
+    "index_02_l": "index_01_l",
+    "index_03_l": "index_02_l",
+    "middle_01_l": "hand_l",
+    "middle_02_l": "middle_01_l",
+    "middle_03_l": "middle_02_l",
+    "ring_01_l": "hand_l",
+    "ring_02_l": "ring_01_l",
+    "ring_03_l": "ring_02_l",
+    "pinky_01_l": "hand_l",
+    "pinky_02_l": "pinky_01_l",
+    "pinky_03_l": "pinky_02_l",
+    "thumb_01_l": "hand_l",
+    "thumb_02_l": "thumb_01_l",
+    "thumb_03_l": "thumb_02_l",
+    "thigh_l": "pelvis",
+    "calf_l": "thigh_l",
+    "foot_l": "calf_l",
+    "ball_l": "foot_l",
+    "clavicle_r": "spine_05",
+    "upperarm_r": "clavicle_r",
+    "lowerarm_r": "upperarm_r",
+    "hand_r": "lowerarm_r",
+    "index_01_r": "hand_r",
+    "index_02_r": "index_01_r",
+    "index_03_r": "index_02_r",
+    "middle_01_r": "hand_r",
+    "middle_02_r": "middle_01_r",
+    "middle_03_r": "middle_02_r",
+    "ring_01_r": "hand_r",
+    "ring_02_r": "ring_01_r",
+    "ring_03_r": "ring_02_r",
+    "pinky_01_r": "hand_r",
+    "pinky_02_r": "pinky_01_r",
+    "pinky_03_r": "pinky_02_r",
+    "thumb_01_r": "hand_r",
+    "thumb_02_r": "thumb_01_r",
+    "thumb_03_r": "thumb_02_r",
+    "thigh_r": "pelvis",
+    "calf_r": "thigh_r",
+    "foot_r": "calf_r",
+    "ball_r": "foot_r"
+  },
+  "retarget_root": "pelvis",
+  "chains": {
+    "Root": [
+      "root",
+      "root"
+    ],
+    "Spine": [
+      "spine_01",
+      "spine_05"
+    ],
+    "Neck": [
+      "neck_01",
+      "neck_02"
+    ],
+    "Head": [
+      "head",
+      "head"
+    ],
+    "LeftClavicle": [
+      "clavicle_l",
+      "clavicle_l"
+    ],
+    "LeftArm": [
+      "upperarm_l",
+      "hand_l"
+    ],
+    "LeftLeg": [
+      "thigh_l",
+      "ball_l"
+    ],
+    "LeftThumb": [
+      "thumb_01_l",
+      "thumb_03_l"
+    ],
+    "LeftIndex": [
+      "index_01_l",
+      "index_03_l"
+    ],
+    "LeftMiddle": [
+      "middle_01_l",
+      "middle_03_l"
+    ],
+    "LeftRing": [
+      "ring_01_l",
+      "ring_03_l"
+    ],
+    "LeftPinky": [
+      "pinky_01_l",
+      "pinky_03_l"
+    ],
+    "RightClavicle": [
+      "clavicle_r",
+      "clavicle_r"
+    ],
+    "RightArm": [
+      "upperarm_r",
+      "hand_r"
+    ],
+    "RightLeg": [
+      "thigh_r",
+      "ball_r"
+    ],
+    "RightThumb": [
+      "thumb_01_r",
+      "thumb_03_r"
+    ],
+    "RightIndex": [
+      "index_01_r",
+      "index_03_r"
+    ],
+    "RightMiddle": [
+      "middle_01_r",
+      "middle_03_r"
+    ],
+    "RightRing": [
+      "ring_01_r",
+      "ring_03_r"
+    ],
+    "RightPinky": [
+      "pinky_01_r",
+      "pinky_03_r"
+    ]
+  },
+  "sha256": {
+    "Mesh/SK_Abdeljalil.fbx": "7ef3473549e26c5b000217474232a64dd8b5f88b0bee89a56317501e8ad2a2ea",
+    "Mesh/SK_Abdeljalil_LOD1.fbx": "b8b4b12cb634920c9636c2c530fe60afaac45ba5a99cf7f8e66709b6963735b3",
+    "Mesh/SK_Abdeljalil_LOD2.fbx": "e8e7f55a136ce5b3893d802719bf333c13c56879af06035a7dadd5ca334ce9a5",
+    "Animation/A_Abdeljalil_Idle.fbx": "5ca9f5115a039a3adac5bf441d6a2f72eee60a6c62bc00be41673d395420ba33",
+    "Animation/A_Abdeljalil_Walk_F.fbx": "dc3865ce641958772cad70e10a5f657a1245bcfb0eec5dfe87b54c82000de76b",
+    "Animation/A_Abdeljalil_Run_F.fbx": "2eae7daed49f726f06d0d763d454ea547e79ea975c48132d1db611bdd029cfd3",
+    "Animation/A_Abdeljalil_Walk_B.fbx": "3bf3b722ca2d046071112636872b08a13832a8173c41003380aeb663bc93f114",
+    "Animation/A_Abdeljalil_Strafe_L.fbx": "6af80106fdaf59898dcde069b2f0fd6f65fc30f08c881dae08402af247fa9d9f",
+    "Animation/A_Abdeljalil_Strafe_R.fbx": "7bdc4cbd1187b1acb07fa3c317a083944db60a64a70d636c030902481b2e6d6c",
+    "Animation/A_Abdeljalil_Jump_Start.fbx": "e951186c397f140dab05a5a8c4fa44d77a92f396dd6a133fd0a8dd8edc417429",
+    "Animation/A_Abdeljalil_Jump_Loop.fbx": "d2a90e44e113a10dcd189df11b379c60ab2c00c94b5720bd2ebd17eb33a0b98e",
+    "Animation/A_Abdeljalil_Jump_Land.fbx": "020c07fc41ec29c50e8678a319087b5b701df26fe9e92282e2eeb1f5fd6e42f1",
+    "Animation/A_Abdeljalil_Wave.fbx": "1243c33fcf9e62ec5e12b3f3a91a1dbe296e6e9eda35605a2c6f8d4dee310735",
+    "Textures/T_Abdeljalil_BC.png": "3ae7e73c3a102155d580de52e10f9b7f44ac8f8791ec10d51ad69843ef0ee645",
+    "Textures/T_Abdeljalil_N.png": "d488b3ff941ca753eeca1f38a3142b8bed9ef453d2a0b7736278bae97d6fd2e4",
+    "Textures/T_Abdeljalil_ORM.png": "134d565c63e32afb5e52c416120180814dfcbf986d5b69299c12ef1317b7d9ea"
+  }
+}

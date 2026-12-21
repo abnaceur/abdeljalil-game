@@ -1,0 +1,59 @@
+Name,DisplayName,District,Kind,UE_X_cm,UE_Y_cm,UE_Z_cm,Yaw_deg,ViewPitch_deg,Blender_X_m,Blender_Y_m,Blender_Z_m
+Start_01_Promenade,ADGM promenade,Al Maryah,Start,-10500.0,9800.0,342.0,-53.7,0,-105.0,-98.0,3.42
+Start_02_WaterGarden,Exchange water garden,Al Maryah,Start,-5400.0,-0.0,342.0,-0.0,0,-54.0,0.0,3.42
+Start_03_UpperPlaza,Upper plaza,Al Maryah,Start,2900.0,-4600.0,1116.0,26.0,0,29.0,46.0,11.16
+Start_04_MarketStreet,Market Street,Al Maryah,Start,15700.0,-4400.0,1116.0,92.0,0,157.0,44.0,11.16
+Start_05_Active,ACTIVE sports fields,Al Maryah,Start,9100.0,-36150.0,356.5,57.0,0,91.0,361.5,3.565
+Start_06_Boulevard,Financial boulevard,Al Maryah,Start,13860.0006,18800.0,1102.0,-90.0,0,138.600006,-188.0,11.02
+Start_07_GateDistrict,Gate Towers,Al Reem,Start,204100.0,70100.0,348.5,-53.0,0,2041.0,-701.0,3.485
+Start_08_ShamsBoutik,Shams Boutik,Al Reem,Start,198400.0,45400.0,348.5,-80.0,0,1984.0,-454.0,3.485
+Start_09_MangroveWalk,Mangrove Place walk,Al Reem,Start,215700.0,22900.0,348.5,-148.0,0,2157.0,-229.0,3.485
+Start_10_CentralPark,Reem Central Park,Al Reem,Start,180100.0,-46100.0,361.3,-46.0,0,1801.0,461.0,3.613
+Start_11_AlFay,Al Fay Park,Al Reem,Start,181800.0,86300.0,361.3,-6.0,0,1818.0,-863.0,3.613
+Start_12_AlReemStreet,Al Reem Street,Al Reem,Start,122400.0,70100.0,348.5,3.0,0,1224.0,-701.0,3.485
+Start_13_MarsaMina,Marsa Mina lawn,Mina Zayed,Start,-122319.5312,-299545.2637,355.3,-246.52,0,-1223.195312,2995.452637,3.553
+Start_14_Campus,42 Abu Dhabi entrance,Mina Zayed,Start,-227124.6094,-183066.0889,358.8,-135.074,0,-2271.246094,1830.660889,3.588
+Start_15_Cluster,42 Abu Dhabi cluster,Mina Zayed,Start,-228686.7676,-184530.6763,358.8,-135.074,0,-2286.867676,1845.306763,3.588
+Start_16_Fish,Mina Fish Market,Mina Zayed,Start,-139260.2295,-127343.9087,358.8,-135.106,0,-1392.602295,1273.439087,3.588
+Start_17_Passenger,Abu Dhabi Cruise Terminal,Mina Zayed,Start,-110267.6636,-300042.1387,353.0,-37.83,0,-1102.676636,3000.421387,3.53
+View_M1,Mangrove Place · portico,Al Reem,Visit,212364.3279,26368.3613,358.8,-69.200931,5.729501,2123.643279,-263.683613,3.588
+View_M2,Mangrove Place · glass doors,Al Reem,Visit,212417.9392,26052.9459,358.8,-64.408698,1.008098,2124.179392,-260.529459,3.588
+View_M3,Mangrove Place · reception desk,Al Reem,Visit,212921.583,25226.1202,358.8,-125.759695,0.085247,2129.21583,-252.261202,3.588
+View_M4,Mangrove Place · lift hall,Al Reem,Visit,213284.3497,24693.51,358.8,-104.335067,0.059172,2132.843497,-246.9351,3.588
+View_M5,Mangrove Place · lobby,Al Reem,Visit,213184.5598,24466.0795,358.8,133.053294,0.401725,2131.845598,-244.660795,3.588
+View_B1,Shams Boutik · street door,Al Reem,Visit,198469.0474,43575.5454,358.8,-120.143436,3.337037,1984.690474,-435.755454,3.588
+View_B2,Shams Boutik · café,Al Reem,Visit,198096.5998,42745.6181,358.8,-152.674709,0.961876,1980.965998,-427.456181,3.588
+View_B3,Shams Boutik · palm court,Al Reem,Visit,191277.8522,46421.0404,358.8,-35.670685,1.346432,1912.778522,-464.210404,3.588
+View_B4,Shams Boutik · shop windows,Al Reem,Visit,192816.8786,45424.3786,358.8,-32.702503,1.143675,1928.168786,-454.243786,3.588
+View_G1,The Galleria · main door,Al Maryah,Visit,12700.7,129.7,1118.8,-168.22413,2.874406,127.007,-1.297,11.188
+View_G2,The Galleria · great room,Al Maryah,Visit,11917.0,-126.0,1118.8,176.732446,11.254302,119.17,1.26,11.188
+View_G3,The Galleria · square door,Al Maryah,Visit,2322.8,197.2,1118.8,-20.352698,2.420379,23.228,-1.972,11.188
+View_G4,The Galleria · diagrid,Al Maryah,Visit,6435.4,-243.7,1118.8,24.907967,16.751709,64.354,2.437,11.188
+View_G5,The Galleria · Market Street,Al Maryah,Visit,15354.4,12.0,1118.8,0.885151,4.247257,153.544,-0.12,11.188
+View_G6,The Galleria · lantern court,Al Maryah,Visit,17123.0,-257.7,1118.8,13.49914,8.267536,171.23,2.577,11.188
+View_G7,The Galleria · east door,Al Maryah,Visit,28547.5,-157.9,1118.8,164.47919,4.14748,285.475,1.579,11.188
+View_G8,The Galleria · shops,Al Maryah,Visit,24627.3,-274.0,1118.8,149.212999,6.032687,246.273,2.74,11.188
+View_C1,42 Abu Dhabi · Al Yamyam Street,Mina Zayed,Visit,-227032.3287,-182945.6501,358.8,-134.157558,8.286376,-2270.323287,1829.456501,3.588
+View_C2,42 Abu Dhabi · sliding doors,Mina Zayed,Visit,-227365.0652,-183359.4415,358.8,-138.76751,2.329579,-2273.650652,1833.594415,3.588
+View_C3,42 Abu Dhabi · reception,Mina Zayed,Visit,-227760.5129,-183766.151,358.8,-138.273349,5.498346,-2277.605129,1837.66151,3.588
+View_C4,42 Abu Dhabi · computer cluster,Mina Zayed,Visit,-228686.1895,-184530.1095,358.8,-133.250215,0.482961,-2286.861895,1845.301095,3.588
+View_C5,42 Abu Dhabi · workstation,Mina Zayed,Visit,-229276.7863,-184600.5481,358.8,-161.407505,-11.488104,-2292.767863,1846.005481,3.588
+View_C6,42 Abu Dhabi · café,Mina Zayed,Visit,-230032.1717,-183933.8254,358.8,145.298019,0.497788,-2300.321717,1839.338254,3.588
+View_C7,42 Abu Dhabi · lounge,Mina Zayed,Visit,-229324.2544,-183255.8511,358.8,86.394994,-0.636975,-2293.242544,1832.558511,3.588
+View_C8,42 Abu Dhabi · meeting pods,Mina Zayed,Visit,-227797.2691,-185824.6342,358.8,-85.662397,0.184155,-2277.972691,1858.246342,3.588
+View_C9,42 Abu Dhabi · auditorium,Mina Zayed,Visit,-231256.1899,-187810.9317,358.8,-76.744405,3.67883,-2312.561899,1878.109317,3.588
+View_CA,42 Abu Dhabi · recreation,Mina Zayed,Visit,-231708.5611,-185333.2763,358.8,83.152636,-1.088744,-2317.085611,1853.332763,3.588
+View_CB,42 Abu Dhabi · courtyard doors,Mina Zayed,Visit,-232166.4719,-183636.4016,358.8,-39.640803,4.09338,-2321.664719,1836.364016,3.588
+View_CC,42 Abu Dhabi · side hall,Mina Zayed,Visit,-231546.4776,-184287.7457,358.8,-30.863488,2.775363,-2315.464776,1842.877457,3.588
+View_CP,42 Abu Dhabi · print station,Mina Zayed,Visit,-231468.3641,-186808.8971,358.8,-162.928868,-5.624188,-2314.683641,1868.088971,3.588
+View_CW,42 Abu Dhabi · wash lobby,Mina Zayed,Visit,-232854.0325,-185518.3234,358.8,-128.173127,-3.020333,-2328.540325,1855.183234,3.588
+View_CQ,42 Abu Dhabi · prayer room,Mina Zayed,Visit,-232735.3174,-186504.5388,358.8,177.082377,-1.937956,-2327.353174,1865.045388,3.588
+View_F1,Fish Market · west doors,Mina Zayed,Visit,-139467.8824,-127141.7086,358.8,-137.662828,5.033694,-1394.678824,1271.417086,3.588
+View_F2,Fish Market · east doors,Mina Zayed,Visit,-139054.6004,-127572.822,358.8,-133.888234,4.591719,-1390.546004,1275.72822,3.588
+View_F3,Fish Market · fresh catch,Mina Zayed,Visit,-140319.8439,-128037.9417,358.8,-103.09414,2.367078,-1403.198439,1280.379417,3.588
+View_F4,Fish Market · the stalls,Mina Zayed,Visit,-140743.3974,-129292.3426,358.8,164.156232,-0.070799,-1407.433974,1292.923426,3.588
+View_A1,421 Arts Campus · forecourt,Mina Zayed,Visit,-203637.3965,-162164.1282,358.8,47.404935,3.409288,-2036.373965,1621.641282,3.588
+View_A2,421 Arts Campus · exhibition,Mina Zayed,Visit,-202280.9475,-160575.8957,358.8,8.734847,1.664528,-2022.809475,1605.758957,3.588
+View_T1,Cruise Terminal · arrivals,Mina Zayed,Visit,-110258.1145,-300132.7241,358.8,-34.179476,6.172197,-1102.581145,3001.327241,3.588
+View_T2,Cruise Terminal · pier lounge,Mina Zayed,Visit,-108900.702,-301302.8627,358.8,-55.223954,8.266882,-1089.00702,3013.028627,3.588
+View_T3,Cruise Terminal · passenger hall,Mina Zayed,Visit,-107359.7213,-303269.3474,358.8,-37.908469,3.662428,-1073.597213,3032.693474,3.588

@@ -1,0 +1,978 @@
+[
+  [
+    "Sheikh Khalifa Bin Zayed Street",
+    "شارع الشيخ خليفة بن زايد"
+  ],
+  [
+    "Sheikh Zayed Bin Sultan Street",
+    "شارع الشيخ زايد بن سلطان"
+  ],
+  [
+    "Ad Durar Street",
+    "شارع الدُّرَر"
+  ],
+  [
+    "Ar Rahah Street",
+    "شارع الرَّاحة"
+  ],
+  [
+    "Yas Street",
+    "شارع ياس"
+  ],
+  [
+    "Mid-Island Parkway",
+    "طريق الجزر الوسطية"
+  ],
+  [
+    "Al Mireef Street",
+    "شارع المِرِيف"
+  ],
+  [
+    "Rashid Bin Jabr Al Halami Street",
+    "شارع راشد بن جبر الحلامي"
+  ],
+  [
+    "As Sa'adiyat Street",
+    "شارع السعديات"
+  ],
+  [
+    "Ad Diyafah Street",
+    "شارع الضِّيافة"
+  ],
+  [
+    "Masdar Pedestrian Zone",
+    "Pedestrian Zone Masdar"
+  ],
+  [
+    "Public Corniche",
+    "الكرنيش العام"
+  ],
+  [
+    "Jacques Chirac Street",
+    "شارع جاك شيراك"
+  ],
+  [
+    "Al Bandar Street",
+    "شارع البَندَر"
+  ],
+  [
+    "Al Misra Street",
+    "شارع المسرى"
+  ],
+  [
+    "Lane 329",
+    "ممر 329"
+  ],
+  [
+    "Al Miyaan Street",
+    "شارع المِيَان"
+  ],
+  [
+    "Ahmed Bin Kulaib Al Hameli Street",
+    "شارع أحمد بن كليب الهاملي"
+  ],
+  [
+    "Laffan Street",
+    "شارع لفان"
+  ],
+  [
+    "Yas Marina Circuit",
+    ""
+  ],
+  [
+    "Ar Rawafid Street",
+    "شارع الرَّوافِد"
+  ],
+  [
+    "Al Ibda' Street",
+    "شارع الإبداع"
+  ],
+  [
+    "Lane 103",
+    "ممر 103"
+  ],
+  [
+    "Al Ibreeq Street",
+    "شارع الإِبريق"
+  ],
+  [
+    "Street 1",
+    "شارع 1"
+  ],
+  [
+    "Street 2",
+    "شارع 2"
+  ],
+  [
+    "Ash Shireen Street",
+    "شارع الشِّرِين"
+  ],
+  [
+    "Ash Shahd Street",
+    "شارع الشَّهد"
+  ],
+  [
+    "Juma Bin Adl Al Rumaithi Street",
+    "شارع جمعة بن عدل الرميثي"
+  ],
+  [
+    "1st Street",
+    "شارع 1"
+  ],
+  [
+    "Al Tilal Street",
+    "شارع التلال"
+  ],
+  [
+    "Shati' Al Saadiyat Street",
+    "شارع شاطئ السعديات"
+  ],
+  [
+    "Street 5",
+    "شارع 5"
+  ],
+  [
+    "Ahmed Bin Abulaziz Al Mubarak Street",
+    "شارع أحمد بن عبدالعزيز المبارك"
+  ],
+  [
+    "Al Adaed Street",
+    "شارع العايد"
+  ],
+  [
+    "Sheikh Khalifa Bridge",
+    "جسر الشيخ خليفة"
+  ],
+  [
+    "Izhara Street",
+    "شارع إزهَرا"
+  ],
+  [
+    "Al Kouwthar Street",
+    "شارع الكُوثَر"
+  ],
+  [
+    "Al Fireej Street",
+    ""
+  ],
+  [
+    "Ahmed Bin Salem Al Muhairbi Street",
+    "شارع أحمد بن سالم المحيربي"
+  ],
+  [
+    "Al Khaleej Al Arabi Street",
+    "شارع الخَلِيج العَربِي"
+  ],
+  [
+    "Yaw Khannour Street",
+    "شارع يَو خَنُّور"
+  ],
+  [
+    "Al Safarjal Street",
+    "شارع السَّفَرجل"
+  ],
+  [
+    "Lane 337",
+    "درب 337"
+  ],
+  [
+    "Al Mawtin Street",
+    "شارع الموطن"
+  ],
+  [
+    "Al Athlah Street",
+    "شارع الأثلة"
+  ],
+  [
+    "Al 'Ishbah Street",
+    "شارع العِشْبَة"
+  ],
+  [
+    "Al Ihtiraf Street",
+    "شارع الإحتراف"
+  ],
+  [
+    "Al Barhi Street",
+    "شارع البَرْحي"
+  ],
+  [
+    "Street 4",
+    "شارع 4"
+  ],
+  [
+    "Al 'Adda-a Street",
+    "شارع العدَّاء"
+  ],
+  [
+    "Al Mu-akhat Street",
+    "شارع المُؤاخاة"
+  ],
+  [
+    "Pit Lane",
+    ""
+  ],
+  [
+    "Al Khuyoul Street",
+    "شارع الخُيُول"
+  ],
+  [
+    "Yas Tunnel",
+    "نفق ياس"
+  ],
+  [
+    "Street 7",
+    ""
+  ],
+  [
+    "Al Heem Street",
+    "شارع الهيم"
+  ],
+  [
+    "Al Hiwayr Street",
+    "شارع الحِوَير"
+  ],
+  [
+    "Ath Thaqafi Street",
+    "شارع الثَّقافِي"
+  ],
+  [
+    "Al Rimal Street",
+    "شارع الرِّمَال"
+  ],
+  [
+    "Al Tirhal Street",
+    "شارع الترحال"
+  ],
+  [
+    "Street 6",
+    "شارع 6"
+  ],
+  [
+    "Al Hasbaah Street",
+    "شارع الحصباة"
+  ],
+  [
+    "Al Markhaniyah Street",
+    "شارع المَرخانِيَّة"
+  ],
+  [
+    "Ad Difaf Street",
+    "شارع الضِّفاف"
+  ],
+  [
+    "Al Tahaddur Street",
+    "شارع التحضر"
+  ],
+  [
+    "Saeed Bin Muaded Al Muhairi Street",
+    "شارع سعيد بن معضد المهيري"
+  ],
+  [
+    "Yas Plaza",
+    "بلازا ياس"
+  ],
+  [
+    "Khor Ghanadhah Street",
+    "شارع خُور غناظة"
+  ],
+  [
+    "Mreefah Street",
+    "شارع مريفة"
+  ],
+  [
+    "Al Nakhwah Street",
+    "شارع النَّخوة"
+  ],
+  [
+    "Lane 101",
+    "ممر 101"
+  ],
+  [
+    "Al Anhar Street",
+    "شارع الأنهار"
+  ],
+  [
+    "Street 3",
+    "شارع 3"
+  ],
+  [
+    "Al Bustan Street",
+    "شارع البُستان"
+  ],
+  [
+    "Dafrah Street",
+    "شارع دَفْرة"
+  ],
+  [
+    "6th street",
+    "شارع 6"
+  ],
+  [
+    "Al Kanari Street",
+    "شارع الكَنارِي"
+  ],
+  [
+    "Al Tanseeq Street",
+    "شارع التَّنْسِيق"
+  ],
+  [
+    "Taxi queue",
+    ""
+  ],
+  [
+    "Al Ibtisamah Street",
+    "شارع الابْتِسَامَة"
+  ],
+  [
+    "Street 11",
+    "شارع 11"
+  ],
+  [
+    "Al Ma'abir Street",
+    "شارع المَعابِر"
+  ],
+  [
+    "Lane 327",
+    "درب 327"
+  ],
+  [
+    "Lane 325",
+    "ممر 325"
+  ],
+  [
+    "Louvre Delivery Access",
+    ""
+  ],
+  [
+    "Al Nahgamat Street",
+    "شارع النغمات"
+  ],
+  [
+    "As Sundus Street",
+    "شارع السُّندُس"
+  ],
+  [
+    "At Tajdeed Street",
+    "شارع التَّجدِيد"
+  ],
+  [
+    "Al Jawdah Street",
+    "شارع الجَودة"
+  ],
+  [
+    "As Salamah Street",
+    "شارع السَّلامة"
+  ],
+  [
+    "Al Masarat Street",
+    "شارع المسارات"
+  ],
+  [
+    "Street 8",
+    "شارع 8"
+  ],
+  [
+    "Sakamkam Street",
+    "شارع سَكَمكَم"
+  ],
+  [
+    "Al Khayl Street",
+    "شارع الخَيل"
+  ],
+  [
+    "Al Itlalah Street",
+    "شارع الإطلاَلَة"
+  ],
+  [
+    "Yas KartZone Track",
+    ""
+  ],
+  [
+    "Shati As Saadiyat",
+    ""
+  ],
+  [
+    "Al Ghadi Street",
+    "شارع الغَادي"
+  ],
+  [
+    "Street 9",
+    "شارع 9"
+  ],
+  [
+    "Wadi May Street",
+    "شارع وادِي مَي"
+  ],
+  [
+    "Inma-a Street",
+    "شارع إِنْماء"
+  ],
+  [
+    "Al Ajnad Street",
+    "شارع الأجناد"
+  ],
+  [
+    "Al Ayham Street",
+    "شارع الأَيْهَم"
+  ],
+  [
+    "Aldar Plaza",
+    "بلازا الدار"
+  ],
+  [
+    "Al Alwan Street",
+    "شارع الألوان"
+  ],
+  [
+    "Al Ittifaq Street",
+    "شارع الاتِّفاق"
+  ],
+  [
+    "At Taradi Street",
+    "شارع التَّراضي"
+  ],
+  [
+    "Al Khayyay Street",
+    "شارع الخياي"
+  ],
+  [
+    "As Sulwan Street",
+    "شارع السُّلوان"
+  ],
+  [
+    "Al Ahwal Street",
+    "شارع الأحوال"
+  ],
+  [
+    "4th Street",
+    "شارع 4"
+  ],
+  [
+    "Al Tayaran Street",
+    "شارع الطَّيَران"
+  ],
+  [
+    "Street 10",
+    "شارع 10"
+  ],
+  [
+    "Lane 304",
+    "ممر 304"
+  ],
+  [
+    "Al Andad Street",
+    "شارع الأنداد"
+  ],
+  [
+    "5th Street",
+    ""
+  ],
+  [
+    "As Saqi Street",
+    "شارع السَّاقِي"
+  ],
+  [
+    "Al Ahkam Street",
+    "شارع الأحكام"
+  ],
+  [
+    "Jabal Milayh Street",
+    "شارع جَبَل ملَيح"
+  ],
+  [
+    "As Su'adaa Street",
+    "شارع السُّعداء"
+  ],
+  [
+    "Al Halaliyyah Street",
+    "شارع الحَلالِيَّة"
+  ],
+  [
+    "Al Irshad Street",
+    "شارع الإِرشاد"
+  ],
+  [
+    "Ar Rabab Street",
+    "شارع الرَّباب"
+  ],
+  [
+    "Al Ihtifalat Street",
+    "شارع الاحتفالات"
+  ],
+  [
+    "2nd Street",
+    "شارع 2"
+  ],
+  [
+    "Al Khuld Street",
+    "شارع الخُلد"
+  ],
+  [
+    "Al Ajmal Street",
+    "شارع الأجمل"
+  ],
+  [
+    "Al Bawarih 1 Street",
+    ""
+  ],
+  [
+    "Al Ihtifal Street",
+    "شارع الاحتفال"
+  ],
+  [
+    "Al Mada-ih Street",
+    "شارع المَدائِح"
+  ],
+  [
+    "Al Qudrah Street",
+    "شارع القُدرة"
+  ],
+  [
+    "Al Abraj Street",
+    "شارع الأبراج"
+  ],
+  [
+    "Ar Rubabah Street",
+    "شارع الرُّبابة"
+  ],
+  [
+    "Al Hani Street",
+    "شارع الهاني"
+  ],
+  [
+    "An Nubough Street",
+    "شارع النُّبُوغ"
+  ],
+  [
+    "Al Alhan Street",
+    "شارع الألحان"
+  ],
+  [
+    "Mintaj Street",
+    "شارع مِنْتاج"
+  ],
+  [
+    "Al Musalla Street",
+    "شارع المُصلى"
+  ],
+  [
+    "Al Munakh Street",
+    "شارع المناخ"
+  ],
+  [
+    "Al Jiyad Street",
+    "شارع الجِياد"
+  ],
+  [
+    "Al Urjuwan Street",
+    "شارع الأرجُوان"
+  ],
+  [
+    "Ar Rimaq Street",
+    "شارع الرماق"
+  ],
+  [
+    "Al Khayl 1 Street",
+    "شارع الخَيل 1"
+  ],
+  [
+    "Ruznamah Street",
+    "شارع رزنامة"
+  ],
+  [
+    "Al Masayeer Street",
+    "شارع المسايير"
+  ],
+  [
+    "Al Tami Street",
+    "شارع الطامي"
+  ],
+  [
+    "Al Ijzal Street",
+    "شارع الإجزال"
+  ],
+  [
+    "Al Namir Street",
+    "شارع النمر"
+  ],
+  [
+    "Al Fintayr Street",
+    "شارع الفَنْتَيْر"
+  ],
+  [
+    "Al Ghizayal Street",
+    "شارع الغزيَّل"
+  ],
+  [
+    "Al Mada-ih 3 Street",
+    "شارع المَدائِح 3"
+  ],
+  [
+    "Al 'Alamah Street",
+    "شارع العلامة"
+  ],
+  [
+    "Al Ard Street",
+    "شارع الأَرْض"
+  ],
+  [
+    "Al Khayl 3 Street",
+    "شارع الخَيل 3"
+  ],
+  [
+    "Al Khayl 2 Street",
+    "شارع الخَيل 2"
+  ],
+  [
+    "Mintaj 1 Street",
+    "شارع مِنْتاج 1"
+  ],
+  [
+    "As Saqi 2 Street",
+    "شارع السَّاقِي 2"
+  ],
+  [
+    "As Saqi 1 Street",
+    "شارع السَّاقِي 1"
+  ],
+  [
+    "As Saqi 3 Street",
+    "شارع السَّاقِي 3"
+  ],
+  [
+    "Wadi Sarabah Street",
+    "شارع وادِي سَرابة"
+  ],
+  [
+    "Ath Thaqafi 1 Street",
+    "شارع الثَّقافِي 1"
+  ],
+  [
+    "Abu Ramramah Street",
+    "شارع أبو رمرامة"
+  ],
+  [
+    "Al Mada-ih 1 Street",
+    "شارع المَدائِح 1"
+  ],
+  [
+    "Al Anwa' Street",
+    "شارع الأنواع"
+  ],
+  [
+    "Al Ijtihad Street",
+    "شارع الاجتِهاد"
+  ],
+  [
+    "Al Mutah Street",
+    "شارع المتاح"
+  ],
+  [
+    "Noun Street",
+    "شارع نُوْن"
+  ],
+  [
+    "Al Jawdah 2 Street",
+    "شارع الجَودة 2"
+  ],
+  [
+    "Al Urjuwan 1 Street",
+    "شارع الأرجُوان 1"
+  ],
+  [
+    "At Tiqniyat 1 Street",
+    "شارع التِّقنيات 1"
+  ],
+  [
+    "Al Kawkab Street",
+    "شارع الكوكب"
+  ],
+  [
+    "Al Shajar Street",
+    "شارع الشجر"
+  ],
+  [
+    "Nisasah Street",
+    "شارع نِصاصة"
+  ],
+  [
+    "Yas KartZone Pit Lane",
+    ""
+  ],
+  [
+    "Al Khayl 4 Street",
+    "شارع الخَيل 4"
+  ],
+  [
+    "Al Manzil Street",
+    "شارع المَنْزِل"
+  ],
+  [
+    "'Arafi Street",
+    "شارع عَرافِي"
+  ],
+  [
+    "As Su'adaa 2 Street",
+    "شارع السُّعداء 2"
+  ],
+  [
+    "Butouk Street",
+    "شارع بَتُوْك"
+  ],
+  [
+    "Lane 102",
+    "ممر 102"
+  ],
+  [
+    "Al Mihrath Street",
+    "شارع المحراث"
+  ],
+  [
+    "Al Risalah Street",
+    "شارع الرسالة"
+  ],
+  [
+    "Al Furou' Street",
+    "شارع الفروع"
+  ],
+  [
+    "6th Lane",
+    ""
+  ],
+  [
+    "Al Mawqi' Street",
+    "شارع الموقع"
+  ],
+  [
+    "Al Ihtifalat 2 Street",
+    "شارع الاحتفالات 2"
+  ],
+  [
+    "Al Ramsh Street",
+    "شارع الرمش"
+  ],
+  [
+    "3rd Street",
+    "شارع 3"
+  ],
+  [
+    "At Tajdeed 1 Street",
+    "شارع التَّجدِيد 1"
+  ],
+  [
+    "Al Qira-ah Street",
+    "شارع القراءة"
+  ],
+  [
+    "5th Lane",
+    ""
+  ],
+  [
+    "7th Lane",
+    ""
+  ],
+  [
+    "Al Fahras Street",
+    "شارع الفهرس"
+  ],
+  [
+    "Ramlat Al Mur Street",
+    "شارع رَملة المُر"
+  ],
+  [
+    "Al Kurras Street",
+    "شارع الكراس"
+  ],
+  [
+    "Al Qawamees Street",
+    "شارع القواميس"
+  ],
+  [
+    "Hamloul Street",
+    "شارع هَمْلول"
+  ],
+  [
+    "As Siraj Street",
+    "شارع السِّراج"
+  ],
+  [
+    "Ath Thaqafi 2 Street",
+    "شارع الثَّقافِي 2"
+  ],
+  [
+    "Al Bahraj Street",
+    "شارع البهرج"
+  ],
+  [
+    "Al Yifrah Street",
+    "شارع اليِفْرَة"
+  ],
+  [
+    "21st Lane",
+    ""
+  ],
+  [
+    "Ar Rizmah Street",
+    "شارع الرِّزمة"
+  ],
+  [
+    "An Niqayrah Street",
+    "شارع النِّقَيرة"
+  ],
+  [
+    "Um Ghafah Street",
+    "شارع أم غافة"
+  ],
+  [
+    "Lane 104",
+    "ممر 104"
+  ],
+  [
+    "Lane 110",
+    "ممر 110"
+  ],
+  [
+    "Al Ittifaq 1 Street",
+    "شارع الاتِّفاق 1"
+  ],
+  [
+    "Lane 108",
+    "ممر 108"
+  ],
+  [
+    "Al Halaliyyah 1 Street",
+    "شارع الحَلالِيَّة 1"
+  ],
+  [
+    "Lane 106",
+    "ممر 106"
+  ],
+  [
+    "Sha'bat Hizeem Street",
+    "شارع شَعبة هِزِيم"
+  ],
+  [
+    "Al Ajnan Street",
+    "شارع الأجنان"
+  ],
+  [
+    "Yaw Al Seeh Street",
+    "شارع يَو السِّيح"
+  ],
+  [
+    "Al Leefah Street",
+    "شارع اللِـيْفَة"
+  ],
+  [
+    "Al Mada-ih 2 Street",
+    "شارع المَدائِح 2"
+  ],
+  [
+    "Omar Al Mukhtar Street",
+    "شارع عُمَر المُختار"
+  ],
+  [
+    "Al Mu-akhat 3 Street",
+    "شارع المُؤاخاة 3"
+  ],
+  [
+    "Al Fajr Street",
+    "شارع الفَجر"
+  ],
+  [
+    "Hadheem 1 Street",
+    "شارع حذيم 1"
+  ],
+  [
+    "Al Baddiy Street",
+    "شارع البدي"
+  ],
+  [
+    "Al Taweel Street",
+    "شارع الطويل"
+  ],
+  [
+    "20th Lane",
+    ""
+  ],
+  [
+    "Al Bikhar Street",
+    "شارع البِخَّار"
+  ],
+  [
+    "Al Ibtisamah 1 Street",
+    "شارع الابتِسامة 1"
+  ],
+  [
+    "Al Ihtifalat 3 Street",
+    "شارع الاحتفالات 3"
+  ],
+  [
+    "Tawi Al Bardah Street",
+    "شارع طَوي البَارْدَة"
+  ],
+  [
+    "An Nafourah Street",
+    "شارع النَّافورة"
+  ],
+  [
+    "Al Sakhr Street",
+    "شارع الصخر"
+  ],
+  [
+    "Al Ashkal Street",
+    "شارع الأشكال"
+  ],
+  [
+    "Al Sha'fah Street",
+    "شارع الشعفة"
+  ],
+  [
+    "Al Mi'mari Street",
+    "شارع المعماري"
+  ],
+  [
+    "Al 'A-im Street",
+    "شارع العائم"
+  ],
+  [
+    "Al Majazi Street",
+    "شارع المجازي"
+  ],
+  [
+    "Al A'midah Street",
+    "شارع الأعمدة"
+  ],
+  [
+    "As Simmani 1 Street",
+    "شارع السِّمَّانِي 1"
+  ],
+  [
+    "Al Misyaf Street",
+    "شارع المِصياف"
+  ],
+  [
+    "Al Hiwayr 1 Street",
+    "شارع الحِوَير 1"
+  ],
+  [
+    "Jabal Ash Shibkah Street",
+    "شارع جَبَل الشِّبكة"
+  ],
+  [
+    "Al Qays Street",
+    "شارع القيس"
+  ],
+  [
+    "As Salhah Street",
+    "شارع الصَّلحة"
+  ],
+  [
+    "Al Ihtiram Street",
+    "شارع الاحترام"
+  ],
+  [
+    "Sayan Street",
+    "شارع سيان"
+  ]
+]

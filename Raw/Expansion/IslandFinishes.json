@@ -1,0 +1,264 @@
+{
+  "Pigment": {
+    "rough": 0.55,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Pigment_BC",
+    "gain": 5,
+    "props": "T_EI_Pigment_ORM",
+    "daytex": "T_EI_Pigment_Day",
+    "nighttex": "T_EI_Pigment_Night"
+  },
+  "Dune": {
+    "rough": 0.92,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Dune_BC",
+    "normal": "T_EI_Dune_N"
+  },
+  "Tarmac": {
+    "rough": 0.8,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Tarmac_BC",
+    "normal": "T_EI_Tarmac_N"
+  },
+  "Tile": {
+    "rough": 0.53,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Tile_BC",
+    "normal": "T_EI_Tile_N"
+  },
+  "Mosaic": {
+    "rough": 0.32,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Mosaic_BC",
+    "normal": "T_EI_Mosaic_N"
+  },
+  "Stucco": {
+    "rough": 0.68,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Stucco_BC",
+    "normal": "T_EI_Stucco_N"
+  },
+  "Ripple": {
+    "rough": 0.23,
+    "metal": 0.18,
+    "day": 0.1,
+    "night": 0.33,
+    "base": "T_EI_Ripple_BC",
+    "normal": "T_EI_Ripple_N"
+  },
+  "Reef": {
+    "rough": 0.26,
+    "metal": 0.06,
+    "day": 0.87,
+    "night": 1.17,
+    "base": "T_EI_Reef_BC",
+    "normal": "T_EI_Reef_N"
+  },
+  "Clouds": {
+    "rough": 0.62,
+    "metal": 0,
+    "day": 0.87,
+    "night": 1,
+    "base": "T_EI_Clouds_BC"
+  },
+  "Clear": {
+    "rough": 0.115,
+    "metal": 0.05,
+    "day": 0,
+    "night": 0,
+    "color": "91d1df",
+    "opacity": 0.184
+  },
+  "OceanPane": {
+    "rough": 0.19,
+    "metal": 0.13,
+    "day": 0.17,
+    "night": 0.3,
+    "color": "299ab6",
+    "opacity": 0.32
+  },
+  "GlassRoof": {
+    "rough": 0.22,
+    "metal": 0.21,
+    "day": 0.08,
+    "night": 0.14,
+    "color": "9dcbd2",
+    "opacity": 0.52
+  },
+  "Masonry": {
+    "rough": 0.81,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Masonry_BC",
+    "normal": "T_EI_Masonry_N"
+  },
+  "SetStone": {
+    "rough": 0.81,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_SetStone_BC",
+    "normal": "T_EI_SetStone_N"
+  },
+  "Canyon": {
+    "rough": 0.87,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Canyon_BC",
+    "normal": "T_EI_Canyon_N"
+  },
+  "Quarry": {
+    "rough": 0.87,
+    "metal": 0,
+    "day": 0,
+    "night": 0,
+    "base": "T_EI_Quarry_BC",
+    "normal": "T_EI_Quarry_N"
+  },
+  "StudioSky": {
+    "rough": 0.69,
+    "metal": 0,
+    "day": 0.839,
+    "night": 0.971,
+    "base": "T_EI_StudioSky_BC"
+  },
+  "NightSky": {
+    "rough": 0.69,
+    "metal": 0,
+    "day": 0.839,
+    "night": 0.971,
+    "base": "T_EI_NightSky_BC"
+  },
+  "CircuitView": {
+    "rough": 0.37,
+    "metal": 0,
+    "day": 1.03,
+    "night": 1.43,
+    "base": "T_EI_CircuitView_BC"
+  },
+  "Screen": {
+    "rough": 0.37,
+    "metal": 0.33,
+    "day": 0.024,
+    "night": 0.13,
+    "base": "T_EI_Screen_BC",
+    "cutout": true
+  },
+  "PearlMesh": {
+    "rough": 0.37,
+    "metal": 0.33,
+    "day": 0.024,
+    "night": 0.13,
+    "base": "T_EI_PearlMesh_BC",
+    "cutout": true
+  },
+  "Letters0": {
+    "rough": 0.47,
+    "metal": 0.05,
+    "day": 0.21,
+    "night": 1.14,
+    "base": "T_EI_Letters0_BC",
+    "cutout": true
+  },
+  "Letters1": {
+    "rough": 0.47,
+    "metal": 0.05,
+    "day": 0.21,
+    "night": 1.14,
+    "base": "T_EI_Letters1_BC"
+  },
+  "Letters2": {
+    "rough": 0.47,
+    "metal": 0.05,
+    "day": 0.21,
+    "night": 1.14,
+    "base": "T_EI_Letters2_BC"
+  },
+  "Letters3": {
+    "rough": 0.47,
+    "metal": 0.05,
+    "day": 0.21,
+    "night": 1.14,
+    "base": "T_EI_Letters3_BC"
+  },
+  "BlueMarble": {
+    "rough": 0.261,
+    "metal": 0.12,
+    "day": 1.14,
+    "night": 1.433,
+    "base": "T_EI_BlueMarble_BC"
+  },
+  "OneBlue": {
+    "rough": 0.51,
+    "metal": 0.015,
+    "day": 1.397,
+    "night": 1.753,
+    "base": "T_EI_OneBlue_BC"
+  },
+  "DeepReef": {
+    "rough": 0.51,
+    "metal": 0.015,
+    "day": 0.936,
+    "night": 1.279,
+    "base": "T_EI_DeepReef_BC"
+  },
+  "Hajar": {
+    "rough": 0.549,
+    "metal": 0,
+    "day": 0.559,
+    "night": 0.764,
+    "base": "T_EI_Hajar_BC"
+  },
+  "Aurora": {
+    "rough": 0.549,
+    "metal": 0,
+    "day": 0.78,
+    "night": 1.04,
+    "base": "T_EI_Aurora_BC"
+  },
+  "Expanded": {
+    "rough": 0.315,
+    "metal": 0.45,
+    "day": 0.031,
+    "night": 0.08,
+    "base": "T_EI_Expanded_BC",
+    "cutout": true
+  },
+  "Letters4": {
+    "rough": 0.47,
+    "metal": 0.05,
+    "day": 0.21,
+    "night": 1.14,
+    "base": "T_EI_Letters4_BC"
+  },
+  "VeilGlass": {
+    "rough": 0.294,
+    "metal": 0.26,
+    "day": 0.029,
+    "night": 0.14,
+    "color": "347d87",
+    "opacity": 0.649
+  },
+  "VeilLight": {
+    "rough": 0.247,
+    "metal": 0.17,
+    "day": 0.039,
+    "night": 0.11,
+    "color": "6198a5",
+    "opacity": 0.585
+  }
+}
