@@ -1,22 +1,32 @@
 # Tideline 1.5 · Abu Dhabi Islands
 
-Race at Yas Marina, then leave the track to explore the islands of Abu Dhabi.
+Start on the grid at Yas Marina. Finish a race, leave the circuit and explore Abu Dhabi’s islands on foot or by car.
 
 <p align="center">
   <img src="Docs/portfolio/tideline.webp" width="552" alt="A violet sports car, two cones and a chequered flag on a pocket-sized race circuit.">
 </p>
 
-A race at Yas Marina and a walk through the city share one world. Try a tournament for lap-by-lap competition, or follow Nora between island landmarks at your own pace.
+[Watch the 2:06 trailer](Docs/portfolio/tideline.mp4) · [English captions](Docs/portfolio/tideline.vtt) · [First drive](Docs/Play.md) · [Build from source](SOURCE.md) · [Credits](#credits)
 
-The trailer follows the violet car across the waterfront, then steps inside the labs and auditorium at 42 Abu Dhabi.
+## Choose your first drive
 
-`Unreal Engine` · `C++` · `3D environments` · `Game systems`
+- **Race** a tournament and carry championship progress from one event to the next.
+- **Explore** the waterfront, find a landmark on the [regional map](Docs/Map/Regional.png) and switch from driving to walking.
+- **Follow Nora** through a series of [missions](#missions) in the same world.
 
-[Trailer · 2:06](https://github.com/abnaceur/personal-website/blob/main/public/film/tideline.mp4) (private portfolio access) · [How to play](#play)
+## Start from a fresh clone
+
+The Unreal Engine and Linux OpenGL editions share game data. The checkout contains the source and project assets. Before building, reassemble the sound bank from its two tracked parts.
+
+```sh
+python3 Tools/join_sound.py
+```
+
+Then follow the [Unreal Engine](#unreal-engine-56) or [Linux companion](#linux-companion) instructions. See [project structure](#project-structure) for the gameplay code, character sources, maps and authoring tools.
 
 ## Project notes
 
-Race at Yas Marina Circuit, then explore the islands with Nora. Both editions read earlier saves. A new tournament adds championship progress, so keep a separate save if you plan to play an older version too.
+Both editions read earlier saves. Keep a separate save if you plan to play an older version after starting a championship.
 
 **[Al Maryah Boulevard](Docs/Boulevard.md)** has a rebuilt 200 m stretch beside the Galleria in both editions. Choose **Free roam** on a new profile or **Pin Point → City → Al Maryah Blvd** on a returning one.
 
@@ -26,7 +36,7 @@ For the regular save locations use `./Play.sh` or `./Releases/Unreal/Linux/Play-
 
 ![Eight drivers on the starting grid at Yas Marina Circuit](Docs/Media/Marina-Grid.jpg)
 
-[Illustrated player guide and map](Docs/Tideline-Guide.pdf) · [Controls and first drive](Docs/Play.md) · [Route planner](Docs/Media/gps.jpg) · [Art, data and audio credits](Docs/Credits.txt)
+[Regional map](Docs/Map/Regional.png) · [Controls and first drive](Docs/Play.md) · [Route planner](Docs/Media/gps.jpg) · [Art, data and audio credits](Docs/Credits.txt)
 
 ## Missions
 
